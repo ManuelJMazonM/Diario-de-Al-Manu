@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "taken_at": "2026-11-28T15:28:57.377380+00:00",
+ "taken_at": "2026-11-28T17:49:44.919970+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 14,
@@ -10,8 +10,8 @@
    "team_id": "37020164",
    "team": "Al-SanJuanitoFC",
    "manager": "Al-SanJuanitoFC",
-   "points": 622,
-   "week_points": 17,
+   "points": 640,
+   "week_points": 35,
    "value": 396033150,
    "position": 1,
    "prev_position": 1
@@ -30,8 +30,8 @@
    "team_id": "37020040",
    "team": "Al-Ilitihad del segu",
    "manager": "Al-Ilitihad del segu",
-   "points": 576,
-   "week_points": 28,
+   "points": 575,
+   "week_points": 27,
    "value": 332929292,
    "position": 3,
    "prev_position": 3
@@ -112,7 +112,7 @@
     "name": "Grimaldo",
     "pos": "DEF",
     "value": 94835875,
-    "points": 110,
+    "points": 118,
     "clause": 94835875
    },
    {
@@ -128,7 +128,7 @@
     "name": "H. Rincón",
     "pos": "DEF",
     "value": 2008596,
-    "points": 31,
+    "points": 40,
     "clause": 2008596
    },
    {
@@ -200,7 +200,7 @@
     "name": "Berenguer",
     "pos": "DEL",
     "value": 52569345,
-    "points": 80,
+    "points": 90,
     "clause": 52569345
    }
   ],
@@ -226,7 +226,7 @@
     "name": "Salinas",
     "pos": "DEF",
     "value": 724185,
-    "points": 28,
+    "points": 26,
     "clause": 1000000
    },
    {
@@ -356,7 +356,7 @@
     "name": "V. Chust",
     "pos": "DEF",
     "value": 7828878,
-    "points": 55,
+    "points": 53,
     "clause": 9127350
    },
    {
@@ -420,7 +420,7 @@
     "name": "Dani Lorenzo",
     "pos": "MED",
     "value": 6678568,
-    "points": 45,
+    "points": 46,
     "clause": 9499986
    },
    {
@@ -526,7 +526,7 @@
     "name": "Izan M.",
     "pos": "MED",
     "value": 941746,
-    "points": 17,
+    "points": 18,
     "clause": 13630301
    },
    {
@@ -534,7 +534,7 @@
     "name": "Nico Williams",
     "pos": "DEL",
     "value": 87971626,
-    "points": 74,
+    "points": 87,
     "clause": 87971626
    }
   ],
@@ -592,7 +592,7 @@
     "name": "Juan Cruz",
     "pos": "MED",
     "value": 1237056,
-    "points": 15,
+    "points": 17,
     "clause": 23024938
    },
    {
@@ -659,10 +659,148 @@
     "date": "2026-11-28T16:15:00+01:00",
     "local": "Málaga CF",
     "visitor": "Athletic Club",
-    "ls": 0,
-    "vs": 0,
-    "state": 2,
+    "ls": 3,
+    "vs": 4,
+    "state": 7,
     "players": [
+     {
+      "id": "3083",
+      "name": "Nico Williams",
+      "points": 13,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3045",
+      "name": "Niño",
+      "points": 12,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "927",
+      "name": "Berenguer",
+      "points": 10,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2318",
+      "name": "O. Sancet",
+      "points": 10,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "91",
+      "name": "Iñaki Williams",
+      "points": 9,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3184",
+      "name": "H. Rincón",
+      "points": 9,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3274",
+      "name": "Cajuste",
+      "points": 8,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3072",
+      "name": "Larrubia",
+      "points": 7,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "74",
+      "name": "Yuri",
+      "points": 5,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3065",
+      "name": "Laporte",
+      "points": 5,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3094",
+      "name": "Edin Terzic",
+      "points": 5,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3034",
+      "name": "Joaquín",
+      "points": 4,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "68",
+      "name": "Unai Simón",
+      "points": 4,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3207",
+      "name": "P. Martínez",
+      "points": 3,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3185",
+      "name": "Gerenabarrena",
+      "points": 3,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3048",
+      "name": "Ramon",
+      "points": 2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3140",
+      "name": "Juan Cruz",
+      "points": 2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "1070",
+      "name": "De Galarreta",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "1787",
+      "name": "Prados",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3213",
+      "name": "Johaneko",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3035",
+      "name": "Izan M.",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3036",
+      "name": "Dani Lorenzo",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3038",
+      "name": "Rafa Rodríguez",
+      "points": 1,
+      "club": "Málaga CF"
+     },
      {
       "id": "3040",
       "name": "A. Herrero",
@@ -670,8 +808,26 @@
       "club": "Málaga CF"
      },
      {
-      "id": "1070",
-      "name": "De Galarreta",
+      "id": "3070",
+      "name": "Chupe",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2315",
+      "name": "Paredes",
+      "points": 1,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2645",
+      "name": "Rego",
+      "points": 1,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3023",
+      "name": "Peio Canales",
       "points": 1,
       "club": "Athletic Club"
      },
@@ -682,38 +838,8 @@
       "club": "Málaga CF"
      },
      {
-      "id": "2525",
-      "name": "Salinas",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3034",
-      "name": "Joaquín",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3035",
-      "name": "Izan M.",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3036",
-      "name": "Dani Lorenzo",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
       "id": "3037",
       "name": "C. Puga",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3038",
-      "name": "Rafa Rodríguez",
       "points": 0,
       "club": "Málaga CF"
      },
@@ -736,26 +862,14 @@
       "club": "Málaga CF"
      },
      {
-      "id": "3045",
-      "name": "Niño",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3048",
-      "name": "Ramon",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
       "id": "3050",
       "name": "Jauregi",
       "points": 0,
       "club": "Málaga CF"
      },
      {
-      "id": "3054",
-      "name": "Recio",
+      "id": "3053",
+      "name": "Funes",
       "points": 0,
       "club": "Málaga CF"
      },
@@ -766,32 +880,8 @@
       "club": "Málaga CF"
      },
      {
-      "id": "3070",
-      "name": "Chupe",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3072",
-      "name": "Larrubia",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
       "id": "3132",
       "name": "J. Berrocal",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3140",
-      "name": "Juan Cruz",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "3207",
-      "name": "P. Martínez",
       "points": 0,
       "club": "Málaga CF"
      },
@@ -802,62 +892,14 @@
       "club": "Málaga CF"
      },
      {
-      "id": "3274",
-      "name": "Cajuste",
-      "points": 0,
-      "club": "Málaga CF"
-     },
-     {
-      "id": "68",
-      "name": "Unai Simón",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "74",
-      "name": "Yuri",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
       "id": "77",
       "name": "Yeray",
       "points": 0,
       "club": "Athletic Club"
      },
      {
-      "id": "91",
-      "name": "Iñaki Williams",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "927",
-      "name": "Berenguer",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "1787",
-      "name": "Prados",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
       "id": "2040",
       "name": "Jauregizar",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "2315",
-      "name": "Paredes",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "2318",
-      "name": "O. Sancet",
       "points": 0,
       "club": "Athletic Club"
      },
@@ -886,50 +928,8 @@
       "club": "Athletic Club"
      },
      {
-      "id": "2645",
-      "name": "Rego",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3023",
-      "name": "Peio Canales",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3065",
-      "name": "Laporte",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3083",
-      "name": "Nico Williams",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
       "id": "3122",
       "name": "Djalo",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3184",
-      "name": "H. Rincón",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3185",
-      "name": "Gerenabarrena",
-      "points": 0,
-      "club": "Athletic Club"
-     },
-     {
-      "id": "3213",
-      "name": "Johaneko",
       "points": 0,
       "club": "Athletic Club"
      },
@@ -938,6 +938,18 @@
       "name": "Vizcay",
       "points": 0,
       "club": "Athletic Club"
+     },
+     {
+      "id": "3054",
+      "name": "Recio",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2525",
+      "name": "Salinas",
+      "points": -2,
+      "club": "Málaga CF"
      }
     ]
    },
@@ -1255,10 +1267,287 @@
     "date": "2026-11-28T18:30:00+01:00",
     "local": "Elche CF",
     "visitor": "Atlético de Madrid",
-    "ls": null,
-    "vs": null,
-    "state": 1,
-    "players": []
+    "ls": 0,
+    "vs": 2,
+    "state": 2,
+    "players": [
+     {
+      "id": "3155",
+      "name": "Grimaldo",
+      "points": 8,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2527",
+      "name": "Simeone",
+      "points": 5,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3193",
+      "name": "Kang-In Lee",
+      "points": 5,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2294",
+      "name": "R.P. Bigas",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2348",
+      "name": "M. Aguado",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2587",
+      "name": "Josan",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2715",
+      "name": "A. Iturbe",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2780",
+      "name": "Grady Diangana",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2922",
+      "name": "Osorio",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2941",
+      "name": "T. Morente",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2958",
+      "name": "Morcillo",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3151",
+      "name": "Buonanotte",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3188",
+      "name": "E. Ponce",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3189",
+      "name": "Barzic",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3190",
+      "name": "Ali Houary",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3268",
+      "name": "Lomonaco",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "67",
+      "name": "Marcos Llorente",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "255",
+      "name": "Le Normand",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "1210",
+      "name": "Giuliano",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "1565",
+      "name": "Barrios",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2321",
+      "name": "J. Musso",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2322",
+      "name": "Oblak",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2326",
+      "name": "Koke",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2480",
+      "name": "Johnny",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2534",
+      "name": "Álex Baena",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2561",
+      "name": "Hancko",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2562",
+      "name": "Marc Pubill",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2643",
+      "name": "Esquivel",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2717",
+      "name": "R. Mendoza",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2881",
+      "name": "D. Martínez",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2944",
+      "name": "Obed Vargas",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3088",
+      "name": "Julián Alvarez",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3114",
+      "name": "Hjulmand",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3194",
+      "name": "Arnau Ortiz",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3255",
+      "name": "J. David",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3311",
+      "name": "Romeo",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2601",
+      "name": "Martim Neto",
+      "points": -1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2933",
+      "name": "Cepeda",
+      "points": -1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2939",
+      "name": "G. Villar",
+      "points": -1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3074",
+      "name": "Germán V.",
+      "points": -1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3147",
+      "name": "Fer Niño",
+      "points": -1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2596",
+      "name": "V. Chust",
+      "points": -2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2613",
+      "name": "M. Dituro",
+      "points": -2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2949",
+      "name": "B. Sangare",
+      "points": -2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3263",
+      "name": "Revivo",
+      "points": -2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2703",
+      "name": "Redondo",
+      "points": -3,
+      "club": "Elche CF"
+     }
+    ]
    },
    {
     "id": "138",
