@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "taken_at": "2026-11-29T15:30:28.416991+00:00",
+ "taken_at": "2026-11-29T18:19:11.458710+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 14,
@@ -10,8 +10,8 @@
    "team_id": "37020164",
    "team": "Al-SanJuanitoFC",
    "manager": "Al-SanJuanitoFC",
-   "points": 660,
-   "week_points": 55,
+   "points": 663,
+   "week_points": 58,
    "value": 401437625,
    "position": 1,
    "prev_position": 1
@@ -20,8 +20,8 @@
    "team_id": "37020040",
    "team": "Al-Ilitihad del segu",
    "manager": "Al-Ilitihad del segu",
-   "points": 592,
-   "week_points": 44,
+   "points": 603,
+   "week_points": 55,
    "value": 331840106,
    "position": 2,
    "prev_position": 3
@@ -80,7 +80,7 @@
     "name": "Javi Rueda",
     "pos": "DEF",
     "value": 3933460,
-    "points": 41,
+    "points": 40,
     "clause": 5368294
    },
    {
@@ -184,7 +184,7 @@
     "name": "F. De Jong",
     "pos": "MED",
     "value": 20915284,
-    "points": 15,
+    "points": 18,
     "clause": 20915284
    },
    {
@@ -274,7 +274,7 @@
     "name": "Pedri",
     "pos": "MED",
     "value": 95229134,
-    "points": 82,
+    "points": 91,
     "clause": 95229134
    },
    {
@@ -298,7 +298,7 @@
     "name": "Aubameyang",
     "pos": "DEL",
     "value": 66545266,
-    "points": 72,
+    "points": 74,
     "clause": 126250095
    },
    {
@@ -314,7 +314,7 @@
     "name": "Luismi Cruz",
     "pos": "DEL",
     "value": 8692843,
-    "points": 60,
+    "points": 62,
     "clause": 13329565
    },
    {
@@ -444,7 +444,7 @@
     "name": "Raphinha",
     "pos": "DEL",
     "value": 162574404,
-    "points": 148,
+    "points": 173,
     "clause": 164722249
    },
    {
@@ -616,7 +616,7 @@
     "name": "Gordon",
     "pos": "DEL",
     "value": 54513217,
-    "points": 65,
+    "points": 74,
     "clause": 69398702
    }
   ]
@@ -2127,72 +2127,174 @@
     "local": "RC Deportivo",
     "visitor": "FC Barcelona",
     "ls": 1,
-    "vs": 1,
-    "state": 2,
+    "vs": 5,
+    "state": 7,
     "players": [
+     {
+      "id": "2522",
+      "name": "Raphinha",
+      "points": 25,
+      "club": "FC Barcelona"
+     },
      {
       "id": "3104",
       "name": "Lamine Yamal",
-      "points": 5,
+      "points": 19,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3100",
+      "name": "Pedri",
+      "points": 12,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3210",
+      "name": "Gordon",
+      "points": 9,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2634",
+      "name": "Joan García",
+      "points": 8,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3092",
+      "name": "Olmo",
+      "points": 8,
       "club": "FC Barcelona"
      },
      {
       "id": "3108",
       "name": "Aubameyang",
-      "points": 4,
-      "club": "RC Deportivo"
-     },
-     {
-      "id": "3100",
-      "name": "Pedri",
-      "points": 3,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2986",
-      "name": "Antonio Hidalgo",
-      "points": 2,
+      "points": 6,
       "club": "RC Deportivo"
      },
      {
       "id": "1976",
       "name": "Hansi Flick",
-      "points": 2,
+      "points": 5,
       "club": "FC Barcelona"
-     },
-     {
-      "id": "2973",
-      "name": "Bil Nsongo",
-      "points": 1,
-      "club": "RC Deportivo"
      },
      {
       "id": "3119",
       "name": "Amatucci",
-      "points": 1,
+      "points": 4,
       "club": "RC Deportivo"
      },
      {
-      "id": "2324",
-      "name": "Giménez",
-      "points": 0,
-      "club": "RC Deportivo"
+      "id": "2757",
+      "name": "Gerard Martín",
+      "points": 4,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1221",
+      "name": "Gavi",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1775",
+      "name": "Cubarsí",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2354",
+      "name": "Eric",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2355",
+      "name": "Kounde",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2358",
+      "name": "F. De Jong",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3208",
+      "name": "Rodri",
+      "points": 3,
+      "club": "FC Barcelona"
      },
      {
       "id": "2362",
       "name": "M. Casadó",
-      "points": 0,
+      "points": 2,
       "club": "RC Deportivo"
      },
      {
       "id": "2962",
       "name": "Luismi Cruz",
-      "points": 0,
+      "points": 2,
       "club": "RC Deportivo"
      },
      {
-      "id": "2963",
-      "name": "Quagliata",
+      "id": "2973",
+      "name": "Bil Nsongo",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3109",
+      "name": "Leo Román",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3249",
+      "name": "Adama Traoré",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2353",
+      "name": "Christensen",
+      "points": 2,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3209",
+      "name": "Adeyemi",
+      "points": 2,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2980",
+      "name": "Eddahchouri",
+      "points": 1,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2994",
+      "name": "Mella",
+      "points": 1,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3076",
+      "name": "Yeremay",
+      "points": 1,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2906",
+      "name": "Cancelo",
+      "points": 1,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2324",
+      "name": "Giménez",
       "points": 0,
       "club": "RC Deportivo"
      },
@@ -2209,26 +2311,20 @@
       "club": "RC Deportivo"
      },
      {
-      "id": "2976",
-      "name": "A. Alti",
-      "points": 0,
-      "club": "RC Deportivo"
-     },
-     {
       "id": "2977",
       "name": "Riki",
       "points": 0,
       "club": "RC Deportivo"
      },
      {
-      "id": "2980",
-      "name": "Eddahchouri",
+      "id": "2985",
+      "name": "Noubi",
       "points": 0,
       "club": "RC Deportivo"
      },
      {
-      "id": "2985",
-      "name": "Noubi",
+      "id": "2986",
+      "name": "Antonio Hidalgo",
       "points": 0,
       "club": "RC Deportivo"
      },
@@ -2251,26 +2347,8 @@
       "club": "RC Deportivo"
      },
      {
-      "id": "2994",
-      "name": "Mella",
-      "points": 0,
-      "club": "RC Deportivo"
-     },
-     {
       "id": "2995",
       "name": "Mario Soriano",
-      "points": 0,
-      "club": "RC Deportivo"
-     },
-     {
-      "id": "3076",
-      "name": "Yeremay",
-      "points": 0,
-      "club": "RC Deportivo"
-     },
-     {
-      "id": "3109",
-      "name": "Leo Román",
       "points": 0,
       "club": "RC Deportivo"
      },
@@ -2287,98 +2365,8 @@
       "club": "RC Deportivo"
      },
      {
-      "id": "3249",
-      "name": "Adama Traoré",
-      "points": 0,
-      "club": "RC Deportivo"
-     },
-     {
-      "id": "1221",
-      "name": "Gavi",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "1775",
-      "name": "Cubarsí",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2353",
-      "name": "Christensen",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2354",
-      "name": "Eric",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2355",
-      "name": "Kounde",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2358",
-      "name": "F. De Jong",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2522",
-      "name": "Raphinha",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2634",
-      "name": "Joan García",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2757",
-      "name": "Gerard Martín",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
       "id": "2783",
       "name": "Szczesny",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "2906",
-      "name": "Cancelo",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "3092",
-      "name": "Olmo",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "3208",
-      "name": "Rodri",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "3209",
-      "name": "Adeyemi",
-      "points": 0,
-      "club": "FC Barcelona"
-     },
-     {
-      "id": "3210",
-      "name": "Gordon",
       "points": 0,
       "club": "FC Barcelona"
      },
@@ -2411,6 +2399,18 @@
       "name": "Orian Goren",
       "points": 0,
       "club": "FC Barcelona"
+     },
+     {
+      "id": "2976",
+      "name": "A. Alti",
+      "points": -2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2963",
+      "name": "Quagliata",
+      "points": -3,
+      "club": "RC Deportivo"
      }
     ]
    },
@@ -2419,10 +2419,293 @@
     "date": "2026-11-29T18:30:00+01:00",
     "local": "Celta",
     "visitor": "Villarreal CF",
-    "ls": null,
-    "vs": null,
-    "state": 1,
-    "players": []
+    "ls": 1,
+    "vs": 1,
+    "state": 2,
+    "players": [
+     {
+      "id": "2603",
+      "name": "Ferran Jutglà",
+      "points": 4,
+      "club": "Celta"
+     },
+     {
+      "id": "2394",
+      "name": "Williot",
+      "points": 3,
+      "club": "Celta"
+     },
+     {
+      "id": "2771",
+      "name": "Mikautadze",
+      "points": 3,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1851",
+      "name": "Claudio Giraldez",
+      "points": 2,
+      "club": "Celta"
+     },
+     {
+      "id": "1849",
+      "name": "Iñigo Perez",
+      "points": 2,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2469",
+      "name": "Costa",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2614",
+      "name": "C. Romero",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2761",
+      "name": "Oluwaseyi",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2934",
+      "name": "Freeman",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2074",
+      "name": "Javi Rodríguez",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2078",
+      "name": "Hugo Alvarez",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2295",
+      "name": "Febas",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2346",
+      "name": "Álvaro Núñez",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2390",
+      "name": "Starfelt",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2397",
+      "name": "Pablo Durán",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2492",
+      "name": "Iago Aspas",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2604",
+      "name": "Carreira",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2607",
+      "name": "Ilaix Moriba",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2654",
+      "name": "El Abdellaoui",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2713",
+      "name": "Ionut Radu",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2884",
+      "name": "A. Arcos",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2913",
+      "name": "Burcio",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2954",
+      "name": "Antañón",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3071",
+      "name": "B. Iglesias",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3123",
+      "name": "Marcos Alonso",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3196",
+      "name": "Bayindir",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3240",
+      "name": "Driouech",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3259",
+      "name": "Cáceres",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "356",
+      "name": "Gerard",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1614",
+      "name": "Cardona",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1959",
+      "name": "Mouriño",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2467",
+      "name": "Júnior R.",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2473",
+      "name": "Gueye",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2504",
+      "name": "Ayoze",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2556",
+      "name": "Buchanan",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2696",
+      "name": "Ruben",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2728",
+      "name": "Renato Veiga",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2868",
+      "name": "Carlos Macià",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3086",
+      "name": "Moleiro",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3087",
+      "name": "Pepe",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3130",
+      "name": "Gulácsi",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3173",
+      "name": "Cheikh Thiam",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3279",
+      "name": "Bonafé",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3308",
+      "name": "Barrera",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2329",
+      "name": "Javi Galán",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "2714",
+      "name": "Javi Rueda",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "1031",
+      "name": "Comesaña",
+      "points": -1,
+      "club": "Villarreal CF"
+     }
+    ]
    },
    {
     "id": "140",
