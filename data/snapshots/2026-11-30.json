@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "taken_at": "2026-11-30T19:07:08.778019+00:00",
+ "taken_at": "2026-11-30T22:55:04.369395+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 14,
@@ -364,7 +364,7 @@
     "name": "Cabrera",
     "pos": "DEF",
     "value": 24833960,
-    "points": 63,
+    "points": 72,
     "clause": 24833960
    },
    {
@@ -576,7 +576,7 @@
     "name": "Mangala",
     "pos": "MED",
     "value": 3484758,
-    "points": 36,
+    "points": 42,
     "clause": 17601283
    },
    {
@@ -2098,10 +2098,299 @@
     "date": "2026-11-30T21:00:00+01:00",
     "local": "RCD Espanyol",
     "visitor": "Getafe CF",
-    "ls": null,
-    "vs": null,
-    "state": 1,
-    "players": []
+    "ls": 0,
+    "vs": 0,
+    "state": 7,
+    "players": [
+     {
+      "id": "2565",
+      "name": "A. Fortuño",
+      "points": 13,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "184",
+      "name": "David Soria",
+      "points": 10,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2924",
+      "name": "Zaid Romero",
+      "points": 10,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3068",
+      "name": "Cabrera",
+      "points": 9,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3098",
+      "name": "Q. Hartman",
+      "points": 9,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3135",
+      "name": "Andrés Garcia",
+      "points": 9,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2452",
+      "name": "Gudelj",
+      "points": 8,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "1930",
+      "name": "El Hilali",
+      "points": 7,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2926",
+      "name": "Boselli",
+      "points": 7,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3150",
+      "name": "Mojica",
+      "points": 7,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3077",
+      "name": "Edu Expósito",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3162",
+      "name": "Hinojo",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3169",
+      "name": "Bauza",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3237",
+      "name": "Bryan",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3305",
+      "name": "A. Santiago",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3133",
+      "name": "Mangala",
+      "points": 6,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3154",
+      "name": "Enes Ünal",
+      "points": 6,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "1938",
+      "name": "Pol Lozano",
+      "points": 5,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2520",
+      "name": "Roberto",
+      "points": 5,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2511",
+      "name": "R. Terrats",
+      "points": 5,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2516",
+      "name": "Puado",
+      "points": 4,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3137",
+      "name": "Satriano",
+      "points": 4,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2623",
+      "name": "Dolan",
+      "points": 3,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2640",
+      "name": "Mario Martín",
+      "points": 3,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3254",
+      "name": "Iván Azón",
+      "points": 3,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "1950",
+      "name": "Jofre",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3131",
+      "name": "Marcos",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3161",
+      "name": "Javi Hernández",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3294",
+      "name": "Eder Sarabia",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "1611",
+      "name": "Bordalás",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3200",
+      "name": "Francho",
+      "points": 1,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2316",
+      "name": "Gorosabel",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2400",
+      "name": "Pere Milla",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2507",
+      "name": "Dmitrovic",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2930",
+      "name": "Nuñez",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3127",
+      "name": "Moscardo",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3177",
+      "name": "Vanja Drkusic",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3315",
+      "name": "Makar",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2363",
+      "name": "Letacek",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2488",
+      "name": "B. Mayoral",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2662",
+      "name": "Risco",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2699",
+      "name": "J. Ives Valou",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2736",
+      "name": "Davinchi",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2774",
+      "name": "Kiko F.",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2776",
+      "name": "A. Abqar",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2819",
+      "name": "Ferrer",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3134",
+      "name": "Saba Sazonov",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3306",
+      "name": "Danfakha",
+      "points": 0,
+      "club": "Getafe CF"
+     }
+    ]
    },
    {
     "id": "137",
