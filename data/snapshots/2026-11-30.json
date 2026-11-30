@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "taken_at": "2026-11-30T06:20:41.043310+00:00",
+ "taken_at": "2026-11-30T19:07:08.778019+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 14,
@@ -12,7 +12,7 @@
    "manager": "Al-SanJuanitoFC",
    "points": 663,
    "week_points": 58,
-   "value": 401437625,
+   "value": 409407222,
    "position": 1,
    "prev_position": 1
   },
@@ -22,7 +22,7 @@
    "manager": "Al-Ilitihad del segu",
    "points": 603,
    "week_points": 55,
-   "value": 331840106,
+   "value": 332359134,
    "position": 2,
    "prev_position": 3
   },
@@ -32,7 +32,7 @@
    "manager": "Al-Moradí CF",
    "points": 585,
    "week_points": 0,
-   "value": 808835617,
+   "value": 754070630,
    "position": 3,
    "prev_position": 2
   },
@@ -42,7 +42,7 @@
    "manager": "Al-Malumitas FC",
    "points": 104,
    "week_points": 0,
-   "value": 160561963,
+   "value": 164100827,
    "position": 4,
    "prev_position": 4
   },
@@ -52,7 +52,7 @@
    "manager": "EnriqueVeteYa69",
    "points": 21,
    "week_points": 0,
-   "value": 144001416,
+   "value": 142797834,
    "position": 5,
    "prev_position": 5
   }
@@ -350,14 +350,6 @@
     "value": 729197,
     "points": 26,
     "clause": 1000000
-   },
-   {
-    "id": "67",
-    "name": "Marcos Llorente",
-    "pos": "DEF",
-    "value": 58604216,
-    "points": 78,
-    "clause": 58604216
    },
    {
     "id": "3026",

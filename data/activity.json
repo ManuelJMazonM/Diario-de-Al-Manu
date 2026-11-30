@@ -1,5 +1,15 @@
 [
  {
+  "id": "128795160",
+  "type": "venta",
+  "date": "2026-11-30T14:55:21+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Marcos Llorente",
+  "player_id": "67",
+  "amount": 63344862
+ },
+ {
   "id": "127618481",
   "type": "fichaje",
   "date": "2026-11-27T16:00:47+01:00",
