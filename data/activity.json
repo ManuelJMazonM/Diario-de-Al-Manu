@@ -1,5 +1,55 @@
 [
  {
+  "id": "130214597",
+  "type": "premio_jornada",
+  "date": "2026-12-01T04:26:18+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": null,
+  "player_id": null,
+  "amount": 5800000
+ },
+ {
+  "id": "130214631",
+  "type": "premio_jornada",
+  "date": "2026-12-01T04:26:18+01:00",
+  "who": "Al-Ilitihad del segu",
+  "other": null,
+  "player": null,
+  "player_id": null,
+  "amount": 5500000
+ },
+ {
+  "id": "130214655",
+  "type": "tipo_8",
+  "date": "2026-12-01T04:26:18+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": null,
+  "player_id": null,
+  "amount": null
+ },
+ {
+  "id": "130214686",
+  "type": "alineacion_incorrecta",
+  "date": "2026-12-01T04:26:18+01:00",
+  "who": "Al-Malumitas FC",
+  "other": null,
+  "player": null,
+  "player_id": null,
+  "amount": null
+ },
+ {
+  "id": "130214720",
+  "type": "alineacion_incorrecta",
+  "date": "2026-12-01T04:26:18+01:00",
+  "who": "EnriqueVeteYa69",
+  "other": null,
+  "player": null,
+  "player_id": null,
+  "amount": null
+ },
+ {
   "id": "128795160",
   "type": "venta",
   "date": "2026-11-30T14:55:21+01:00",
