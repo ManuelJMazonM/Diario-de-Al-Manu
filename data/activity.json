@@ -1,5 +1,15 @@
 [
  {
+  "id": "132486139",
+  "type": "fichaje",
+  "date": "2026-12-02T16:00:39+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "Bellerín",
+  "player_id": "2414",
+  "amount": 11561751
+ },
+ {
   "id": "130214597",
   "type": "premio_jornada",
   "date": "2026-12-01T04:26:18+01:00",
