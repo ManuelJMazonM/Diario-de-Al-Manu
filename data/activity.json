@@ -1,5 +1,15 @@
 [
  {
+  "id": "133082254",
+  "type": "venta",
+  "date": "2026-12-03T16:36:58+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "F. De Jong",
+  "player_id": "2358",
+  "amount": 20534233
+ },
+ {
   "id": "132486139",
   "type": "fichaje",
   "date": "2026-12-02T16:00:39+01:00",
