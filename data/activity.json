@@ -1,5 +1,35 @@
 [
  {
+  "id": "133919367",
+  "type": "venta",
+  "date": "2026-12-05T17:43:54+01:00",
+  "who": "Al-Ilitihad del segu",
+  "other": null,
+  "player": "Nuñez",
+  "player_id": "2930",
+  "amount": 2186220
+ },
+ {
+  "id": "133919340",
+  "type": "venta",
+  "date": "2026-12-05T17:43:48+01:00",
+  "who": "Al-Ilitihad del segu",
+  "other": null,
+  "player": "Rafita",
+  "player_id": "3041",
+  "amount": 3258567
+ },
+ {
+  "id": "133919301",
+  "type": "venta",
+  "date": "2026-12-05T17:43:41+01:00",
+  "who": "Al-Ilitihad del segu",
+  "other": null,
+  "player": "Vivian",
+  "player_id": "2314",
+  "amount": 5135265
+ },
+ {
   "id": "133878660",
   "type": "fichaje",
   "date": "2026-12-05T16:01:04+01:00",

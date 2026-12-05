@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "taken_at": "2026-12-05T15:34:54.352136+00:00",
+ "taken_at": "2026-12-05T18:25:47.932942+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 15,
@@ -10,8 +10,8 @@
    "team_id": "37020164",
    "team": "Al-SanJuanitoFC",
    "manager": "Al-SanJuanitoFC",
-   "points": 685,
-   "week_points": 22,
+   "points": 700,
+   "week_points": 37,
    "value": 428089905,
    "position": 1,
    "prev_position": 1
@@ -20,9 +20,9 @@
    "team_id": "37020040",
    "team": "Al-Ilitihad del segu",
    "manager": "Al-Ilitihad del segu",
-   "points": 624,
-   "week_points": 21,
-   "value": 356012003,
+   "points": 626,
+   "week_points": 23,
+   "value": 345153184,
    "position": 2,
    "prev_position": 2
   },
@@ -64,7 +64,7 @@
     "name": "Ryan",
     "pos": "POR",
     "value": 15520758,
-    "points": 92,
+    "points": 97,
     "clause": 26647235
    },
    {
@@ -88,7 +88,7 @@
     "name": "Nacho Perez",
     "pos": "DEF",
     "value": 1574722,
-    "points": 48,
+    "points": 49,
     "clause": 1574722
    },
    {
@@ -104,7 +104,7 @@
     "name": "Lejeune",
     "pos": "DEF",
     "value": 16245339,
-    "points": 48,
+    "points": 58,
     "clause": 16245339
    },
    {
@@ -120,7 +120,7 @@
     "name": "Mandi",
     "pos": "DEF",
     "value": 4536360,
-    "points": 42,
+    "points": 44,
     "clause": 4536360
    },
    {
@@ -230,14 +230,6 @@
     "clause": 9127350
    },
    {
-    "id": "2930",
-    "name": "Nuñez",
-    "pos": "DEF",
-    "value": 2011930,
-    "points": 27,
-    "clause": 7500000
-   },
-   {
     "id": "3284",
     "name": "Carvajal",
     "pos": "DEF",
@@ -246,28 +238,12 @@
     "clause": 6557140
    },
    {
-    "id": "3041",
-    "name": "Rafita",
-    "pos": "DEF",
-    "value": 3558877,
-    "points": 43,
-    "clause": 5666674
-   },
-   {
     "id": "3263",
     "name": "Revivo",
     "pos": "DEF",
     "value": 14312427,
     "points": 69,
     "clause": 14312427
-   },
-   {
-    "id": "2314",
-    "name": "Vivian",
-    "pos": "DEF",
-    "value": 5288012,
-    "points": 27,
-    "clause": 5288012
    },
    {
     "id": "1337",
@@ -306,7 +282,7 @@
     "name": "I. Romero",
     "pos": "DEL",
     "value": 5744763,
-    "points": 61,
+    "points": 63,
     "clause": 6200000
    },
    {
@@ -502,7 +478,7 @@
     "name": "Álvaro García",
     "pos": "MED",
     "value": 6923750,
-    "points": 43,
+    "points": 56,
     "clause": 23204656
    },
    {
@@ -629,10 +605,281 @@
     "date": "2026-12-05T18:30:00+01:00",
     "local": "Villarreal CF",
     "visitor": "Real Sociedad",
-    "ls": null,
-    "vs": null,
-    "state": 1,
-    "players": []
+    "ls": 0,
+    "vs": 0,
+    "state": 3,
+    "players": [
+     {
+      "id": "1989",
+      "name": "Sergio Gómez",
+      "points": 3,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1849",
+      "name": "Iñigo Perez",
+      "points": 2,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2761",
+      "name": "Oluwaseyi",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2771",
+      "name": "Mikautadze",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3086",
+      "name": "Moleiro",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "274",
+      "name": "Remiro",
+      "points": 1,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "356",
+      "name": "Gerard",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1031",
+      "name": "Comesaña",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1614",
+      "name": "Cardona",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1959",
+      "name": "Mouriño",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2467",
+      "name": "Júnior R.",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2469",
+      "name": "Costa",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2473",
+      "name": "Gueye",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2504",
+      "name": "Ayoze",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2556",
+      "name": "Buchanan",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2696",
+      "name": "Ruben",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2698",
+      "name": "Pau Navarro",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2868",
+      "name": "Carlos Macià",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2934",
+      "name": "Freeman",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3087",
+      "name": "Pepe",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3130",
+      "name": "Gulácsi",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3173",
+      "name": "Cheikh Thiam",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3279",
+      "name": "Bonafé",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "265",
+      "name": "Zubeldia",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1197",
+      "name": "Kubo",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1215",
+      "name": "Turrientes",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2435",
+      "name": "Marrero",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2438",
+      "name": "Aihen",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2439",
+      "name": "Pacheco",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2443",
+      "name": "Aramburu",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2444",
+      "name": "Sucic",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2446",
+      "name": "Zakharyan",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2448",
+      "name": "Oskarsson",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2621",
+      "name": "Gorrotxa",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2656",
+      "name": "Jon Martin",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2665",
+      "name": "Marín",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2772",
+      "name": "C. Soler",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2818",
+      "name": "Hector Fort",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2836",
+      "name": "Lebarbier",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2955",
+      "name": "Ochieng",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3085",
+      "name": "Guedes",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3091",
+      "name": "Oyarzabal",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3238",
+      "name": "M. Sarr",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3316",
+      "name": "Diaz",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2614",
+      "name": "C. Romero",
+      "points": -1,
+      "club": "Villarreal CF"
+     }
+    ]
    },
    {
     "id": "142",
@@ -649,33 +896,189 @@
     "date": "2026-12-05T16:15:00+01:00",
     "local": "Rayo Vallecano",
     "visitor": "Levante UD",
-    "ls": 0,
-    "vs": 0,
-    "state": 2,
+    "ls": 2,
+    "vs": 1,
+    "state": 7,
     "players": [
      {
       "id": "886",
       "name": "De Frutos",
-      "points": 1,
+      "points": 15,
       "club": "Rayo Vallecano"
      },
      {
       "id": "1029",
       "name": "Álvaro García",
-      "points": 0,
+      "points": 13,
       "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3082",
+      "name": "Lejeune",
+      "points": 10,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3081",
+      "name": "Ratiu",
+      "points": 9,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2300",
+      "name": "Dela",
+      "points": 9,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2383",
+      "name": "Pathé I. Ciss",
+      "points": 8,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2384",
+      "name": "Unai Lopez",
+      "points": 8,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2700",
+      "name": "Etta Eyong",
+      "points": 8,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2382",
+      "name": "Isi",
+      "points": 7,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3267",
+      "name": "Emil Audero",
+      "points": 7,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3230",
+      "name": "Thiago",
+      "points": 6,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2385",
+      "name": "Pedro Díaz",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3097",
+      "name": "Beñat",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3244",
+      "name": "G. Bouaré",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2755",
+      "name": "Ryan",
+      "points": 5,
+      "club": "Levante UD"
      },
      {
       "id": "1056",
       "name": "Pedrosa",
-      "points": 0,
+      "points": 4,
       "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2445",
+      "name": "Olasagasti",
+      "points": 3,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3165",
+      "name": "Marc Santos",
+      "points": 3,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2465",
+      "name": "Fran Pérez",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2798",
+      "name": "Alemâo",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3198",
+      "name": "Tsitaishvili",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2302",
+      "name": "R. Brugué",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2303",
+      "name": "I. Romero",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3164",
+      "name": "Bardeli",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3174",
+      "name": "Mandi",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3228",
+      "name": "Requena",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3256",
+      "name": "Ratkov",
+      "points": 2,
+      "club": "Levante UD"
      },
      {
       "id": "1103",
       "name": "Óscar Valentín",
-      "points": 0,
+      "points": 1,
       "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2673",
+      "name": "Paco Cortes",
+      "points": 1,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2742",
+      "name": "Nacho Perez",
+      "points": 1,
+      "club": "Levante UD"
      },
      {
       "id": "1121",
@@ -690,38 +1093,8 @@
       "club": "Rayo Vallecano"
      },
      {
-      "id": "2382",
-      "name": "Isi",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "2383",
-      "name": "Pathé I. Ciss",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "2384",
-      "name": "Unai Lopez",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "2385",
-      "name": "Pedro Díaz",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
       "id": "2386",
       "name": "Nteka",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "2465",
-      "name": "Fran Pérez",
       "points": 0,
       "club": "Rayo Vallecano"
      },
@@ -732,26 +1105,8 @@
       "club": "Rayo Vallecano"
      },
      {
-      "id": "2798",
-      "name": "Alemâo",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
       "id": "2813",
       "name": "Rayane",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "3081",
-      "name": "Ratiu",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "3082",
-      "name": "Lejeune",
       "points": 0,
       "club": "Rayo Vallecano"
      },
@@ -768,50 +1123,8 @@
       "club": "Rayo Vallecano"
      },
      {
-      "id": "3198",
-      "name": "Tsitaishvili",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "3244",
-      "name": "G. Bouaré",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "3267",
-      "name": "Emil Audero",
-      "points": 0,
-      "club": "Rayo Vallecano"
-     },
-     {
-      "id": "2300",
-      "name": "Dela",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2302",
-      "name": "R. Brugué",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2303",
-      "name": "I. Romero",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
       "id": "2395",
       "name": "Hugo Sotelo",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2445",
-      "name": "Olasagasti",
       "points": 0,
       "club": "Levante UD"
      },
@@ -828,32 +1141,8 @@
       "club": "Levante UD"
      },
      {
-      "id": "2670",
-      "name": "Víctor G.",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2673",
-      "name": "Paco Cortes",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2700",
-      "name": "Etta Eyong",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2742",
-      "name": "Nacho Perez",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "2755",
-      "name": "Ryan",
+      "id": "2877",
+      "name": "Luís Castro",
       "points": 0,
       "club": "Levante UD"
      },
@@ -864,32 +1153,8 @@
       "club": "Levante UD"
      },
      {
-      "id": "3164",
-      "name": "Bardeli",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "3165",
-      "name": "Marc Santos",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "3174",
-      "name": "Mandi",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
       "id": "3227",
       "name": "Ifeanyi Ndukwe",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
-      "id": "3228",
-      "name": "Requena",
       "points": 0,
       "club": "Levante UD"
      },
@@ -900,21 +1165,15 @@
       "club": "Levante UD"
      },
      {
-      "id": "3230",
-      "name": "Thiago",
-      "points": 0,
-      "club": "Levante UD"
-     },
-     {
       "id": "3246",
       "name": "Axel Tape",
       "points": 0,
       "club": "Levante UD"
      },
      {
-      "id": "3256",
-      "name": "Ratkov",
-      "points": 0,
+      "id": "2670",
+      "name": "Víctor G.",
+      "points": -1,
       "club": "Levante UD"
      }
     ]
