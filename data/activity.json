@@ -1,5 +1,15 @@
 [
  {
+  "id": "134034522",
+  "type": "compra",
+  "date": "2026-12-05T21:58:32+01:00",
+  "who": "Al-Ilitihad del segu",
+  "other": "Al-Moradí CF",
+  "player": "Félix Correia",
+  "player_id": "3262",
+  "amount": 20827297
+ },
+ {
   "id": "133919367",
   "type": "venta",
   "date": "2026-12-05T17:43:54+01:00",
