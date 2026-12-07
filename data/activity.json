@@ -1,5 +1,65 @@
 [
  {
+  "id": "134763918",
+  "type": "venta",
+  "date": "2026-12-07T16:07:38+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "Blanco",
+  "player_id": "3069",
+  "amount": 12718183
+ },
+ {
+  "id": "134763885",
+  "type": "venta",
+  "date": "2026-12-07T16:07:33+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "Dotor",
+  "player_id": "3044",
+  "amount": 3183714
+ },
+ {
+  "id": "134762748",
+  "type": "compra",
+  "date": "2026-12-07T16:05:22+01:00",
+  "who": "Al-Moradí CF",
+  "other": "Al-SanJuanitoFC",
+  "player": "Lejeune",
+  "player_id": "3082",
+  "amount": 16745102
+ },
+ {
+  "id": "134761979",
+  "type": "venta",
+  "date": "2026-12-07T16:03:59+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Moi Gómez",
+  "player_id": "680",
+  "amount": 8252641
+ },
+ {
+  "id": "134761920",
+  "type": "venta",
+  "date": "2026-12-07T16:03:49+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Marc Roca",
+  "player_id": "2418",
+  "amount": 47097521
+ },
+ {
+  "id": "134759970",
+  "type": "fichaje",
+  "date": "2026-12-07T16:01:01+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Roberto",
+  "player_id": "2520",
+  "amount": 47805558
+ },
+ {
   "id": "134252898",
   "type": "fichaje",
   "date": "2026-12-06T16:00:08+01:00",

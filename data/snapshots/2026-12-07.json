@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "taken_at": "2026-12-07T06:20:41.230367+00:00",
+ "taken_at": "2026-12-07T23:18:50.589712+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 15,
@@ -12,7 +12,7 @@
    "manager": "Al-SanJuanitoFC",
    "points": 731,
    "week_points": 68,
-   "value": 468645084,
+   "value": 440723411,
    "position": 1,
    "prev_position": 1
   },
@@ -20,9 +20,9 @@
    "team_id": "37020040",
    "team": "Al-Ilitihad del segu",
    "manager": "Al-Ilitihad del segu",
-   "points": 646,
-   "week_points": 43,
-   "value": 372729306,
+   "points": 644,
+   "week_points": 41,
+   "value": 374256743,
    "position": 2,
    "prev_position": 2
   },
@@ -30,9 +30,9 @@
    "team_id": "37006883",
    "team": "Al-Moradí CF",
    "manager": "Al-Moradí CF",
-   "points": 622,
-   "week_points": 37,
-   "value": 789808400,
+   "points": 632,
+   "week_points": 47,
+   "value": 807362108,
    "position": 3,
    "prev_position": 3
   },
@@ -42,7 +42,7 @@
    "manager": "Al-Malumitas FC",
    "points": 104,
    "week_points": 0,
-   "value": 175652881,
+   "value": 177372992,
    "position": 4,
    "prev_position": 4
   },
@@ -52,7 +52,7 @@
    "manager": "EnriqueVeteYa69",
    "points": 21,
    "week_points": 0,
-   "value": 138610095,
+   "value": 138779661,
    "position": 5,
    "prev_position": 5
   }
@@ -63,7 +63,7 @@
     "id": "2755",
     "name": "Ryan",
     "pos": "POR",
-    "value": 15159995,
+    "value": 14983020,
     "points": 97,
     "clause": 26647235
    },
@@ -71,15 +71,15 @@
     "id": "2742",
     "name": "Nacho Perez",
     "pos": "DEF",
-    "value": 1556237,
+    "value": 1543401,
     "points": 49,
-    "clause": 1556237
+    "clause": 1543401
    },
    {
     "id": "2604",
     "name": "Carreira",
     "pos": "DEF",
-    "value": 4381949,
+    "value": 4296584,
     "points": 44,
     "clause": 5371965
    },
@@ -87,7 +87,7 @@
     "id": "2414",
     "name": "Bellerín",
     "pos": "DEF",
-    "value": 11133431,
+    "value": 11148899,
     "points": 50,
     "clause": 11561751
    },
@@ -95,7 +95,7 @@
     "id": "2714",
     "name": "Javi Rueda",
     "pos": "DEF",
-    "value": 3388344,
+    "value": 3318194,
     "points": 37,
     "clause": 5368294
    },
@@ -103,23 +103,15 @@
     "id": "2785",
     "name": "Riedel",
     "pos": "DEF",
-    "value": 2657038,
+    "value": 2721682,
     "points": 51,
-    "clause": 2866248
-   },
-   {
-    "id": "3082",
-    "name": "Lejeune",
-    "pos": "DEF",
-    "value": 16745102,
-    "points": 58,
-    "clause": 16745102
+    "clause": 12866248
    },
    {
     "id": "1930",
     "name": "El Hilali",
     "pos": "DEF",
-    "value": 34948904,
+    "value": 34156327,
     "points": 74,
     "clause": 36180862
    },
@@ -127,15 +119,15 @@
     "id": "3155",
     "name": "Grimaldo",
     "pos": "DEF",
-    "value": 112306972,
+    "value": 113142535,
     "points": 129,
-    "clause": 112306972
+    "clause": 113142535
    },
    {
     "id": "3174",
     "name": "Mandi",
     "pos": "DEF",
-    "value": 4388844,
+    "value": 4328691,
     "points": 44,
     "clause": 4442114
    },
@@ -143,15 +135,15 @@
     "id": "3184",
     "name": "H. Rincón",
     "pos": "DEF",
-    "value": 2452196,
+    "value": 2478239,
     "points": 43,
-    "clause": 2452196
+    "clause": 2478239
    },
    {
     "id": "2868",
     "name": "Carlos Macià",
     "pos": "MED",
-    "value": 831992,
+    "value": 827979,
     "points": 36,
     "clause": 1000000
    },
@@ -159,55 +151,39 @@
     "id": "2932",
     "name": "Ángel Pérez",
     "pos": "MED",
-    "value": 47437004,
+    "value": 48825912,
     "points": 93,
-    "clause": 47437004
+    "clause": 48825912
    },
    {
     "id": "2995",
     "name": "Mario Soriano",
     "pos": "MED",
-    "value": 46642679,
+    "value": 45922320,
     "points": 88,
-    "clause": 46642679
-   },
-   {
-    "id": "3044",
-    "name": "Dotor",
-    "pos": "MED",
-    "value": 3214217,
-    "points": 49,
-    "clause": 5389187
-   },
-   {
-    "id": "3069",
-    "name": "Blanco",
-    "pos": "MED",
-    "value": 11970132,
-    "points": 63,
-    "clause": 11970132
+    "clause": 45922320
    },
    {
     "id": "2464",
     "name": "Pepelu",
     "pos": "MED",
-    "value": 77062035,
+    "value": 78723078,
     "points": 91,
-    "clause": 77062035
+    "clause": 78723078
    },
    {
     "id": "927",
     "name": "Berenguer",
     "pos": "DEL",
-    "value": 71513919,
+    "value": 73570977,
     "points": 99,
-    "clause": 71513919
+    "clause": 73570977
    },
    {
     "id": "3129",
     "name": "Carlos Espí",
     "pos": "DEL",
-    "value": 4861872,
+    "value": 4784230,
     "points": 35,
     "clause": 16491296
    }
@@ -217,23 +193,23 @@
     "id": "3040",
     "name": "A. Herrero",
     "pos": "POR",
-    "value": 10295895,
-    "points": 60,
-    "clause": 10295895
+    "value": 10080963,
+    "points": 57,
+    "clause": 10080963
    },
    {
     "id": "2963",
     "name": "Quagliata",
     "pos": "DEF",
-    "value": 3537487,
+    "value": 3611071,
     "points": 56,
-    "clause": 3537487
+    "clause": 3611071
    },
    {
     "id": "2596",
     "name": "V. Chust",
     "pos": "DEF",
-    "value": 7502197,
+    "value": 7443215,
     "points": 59,
     "clause": 9127350
    },
@@ -241,23 +217,23 @@
     "id": "2938",
     "name": "Koski",
     "pos": "DEF",
-    "value": 35109676,
+    "value": 35127247,
     "points": 77,
-    "clause": 35109676
+    "clause": 35127247
    },
    {
     "id": "3263",
     "name": "Revivo",
     "pos": "DEF",
-    "value": 14347166,
+    "value": 14271018,
     "points": 70,
-    "clause": 14347166
+    "clause": 14271018
    },
    {
     "id": "3284",
     "name": "Carvajal",
     "pos": "DEF",
-    "value": 5370629,
+    "value": 5233300,
     "points": 4,
     "clause": 6557140
    },
@@ -265,7 +241,7 @@
     "id": "1337",
     "name": "Tenaglia",
     "pos": "DEF",
-    "value": 17708458,
+    "value": 17928284,
     "points": 67,
     "clause": 29318523
    },
@@ -273,31 +249,31 @@
     "id": "3099",
     "name": "Fornals",
     "pos": "MED",
-    "value": 52534229,
+    "value": 53298248,
     "points": 88,
-    "clause": 52534229
+    "clause": 53298248
    },
    {
     "id": "3100",
     "name": "Pedri",
     "pos": "MED",
-    "value": 110200832,
+    "value": 107839725,
     "points": 99,
-    "clause": 110200832
+    "clause": 107839725
    },
    {
     "id": "3036",
     "name": "Dani Lorenzo",
     "pos": "MED",
-    "value": 5613894,
-    "points": 46,
+    "value": 5491591,
+    "points": 47,
     "clause": 9499986
    },
    {
     "id": "3108",
     "name": "Aubameyang",
     "pos": "DEL",
-    "value": 73690525,
+    "value": 75574473,
     "points": 86,
     "clause": 126250095
    },
@@ -305,15 +281,15 @@
     "id": "3262",
     "name": "Félix Correia",
     "pos": "DEL",
-    "value": 21843644,
-    "points": 73,
-    "clause": 21843644
+    "value": 22355462,
+    "points": 84,
+    "clause": 22355462
    },
    {
     "id": "2962",
     "name": "Luismi Cruz",
     "pos": "DEL",
-    "value": 7640815,
+    "value": 7498295,
     "points": 64,
     "clause": 13329565
    },
@@ -321,7 +297,7 @@
     "id": "2303",
     "name": "I. Romero",
     "pos": "DEL",
-    "value": 5660331,
+    "value": 5593761,
     "points": 63,
     "clause": 6200000
    },
@@ -329,123 +305,123 @@
     "id": "2712",
     "name": "Pablo García",
     "pos": "DEL",
-    "value": 3200965,
+    "value": 3128420,
     "points": 52,
-    "clause": 3200965
+    "clause": 3128420
    }
   ],
   "37006883": [
    {
-    "id": "204",
-    "name": "Aitor Fdez",
-    "pos": "POR",
-    "value": 903386,
-    "points": 27,
-    "clause": 1000000
-   },
-   {
     "id": "988",
     "name": "Sivera",
     "pos": "POR",
-    "value": 24458799,
+    "value": 24227235,
     "points": 106,
     "clause": 47037289
    },
    {
-    "id": "2525",
-    "name": "Salinas",
-    "pos": "DEF",
-    "value": 729636,
-    "points": 26,
+    "id": "204",
+    "name": "Aitor Fdez",
+    "pos": "POR",
+    "value": 895360,
+    "points": 27,
     "clause": 1000000
    },
    {
     "id": "2530",
     "name": "Huijsen",
     "pos": "DEF",
-    "value": 69995061,
+    "value": 70858612,
     "points": 92,
-    "clause": 69995061
+    "clause": 70858612
    },
    {
-    "id": "3026",
-    "name": "Pablo Ramón",
+    "id": "2525",
+    "name": "Salinas",
     "pos": "DEF",
-    "value": 2584092,
-    "points": 52,
-    "clause": 2584092
+    "value": 728560,
+    "points": 25,
+    "clause": 1000000
    },
    {
     "id": "3068",
     "name": "Cabrera",
     "pos": "DEF",
-    "value": 28209462,
+    "value": 28534858,
     "points": 72,
-    "clause": 28209462
+    "clause": 28534858
+   },
+   {
+    "id": "3026",
+    "name": "Pablo Ramón",
+    "pos": "DEF",
+    "value": 2531796,
+    "points": 52,
+    "clause": 2531796
+   },
+   {
+    "id": "3082",
+    "name": "Lejeune",
+    "pos": "DEF",
+    "value": 17095080,
+    "points": 58,
+    "clause": 17095080
    },
    {
     "id": "3101",
     "name": "Bellingham",
     "pos": "MED",
-    "value": 160674222,
+    "value": 162072023,
     "points": 141,
-    "clause": 160674222
-   },
-   {
-    "id": "2418",
-    "name": "Marc Roca",
-    "pos": "MED",
-    "value": 44976256,
-    "points": 70,
-    "clause": 44976256
-   },
-   {
-    "id": "680",
-    "name": "Moi Gómez",
-    "pos": "MED",
-    "value": 9118340,
-    "points": 67,
-    "clause": 9118340
-   },
-   {
-    "id": "1674",
-    "name": "Arda Güler",
-    "pos": "MED",
-    "value": 155751297,
-    "points": 166,
-    "clause": 155751297
-   },
-   {
-    "id": "652",
-    "name": "Rubén García",
-    "pos": "MED",
-    "value": 21434212,
-    "points": 76,
-    "clause": 21434212
+    "clause": 162072023
    },
    {
     "id": "2556",
     "name": "Buchanan",
     "pos": "MED",
-    "value": 10233992,
+    "value": 10405141,
     "points": 51,
-    "clause": 10233992
+    "clause": 10405141
+   },
+   {
+    "id": "1674",
+    "name": "Arda Güler",
+    "pos": "MED",
+    "value": 156465234,
+    "points": 166,
+    "clause": 156465234
+   },
+   {
+    "id": "652",
+    "name": "Rubén García",
+    "pos": "MED",
+    "value": 21611813,
+    "points": 76,
+    "clause": 21611813
    },
    {
     "id": "3152",
     "name": "Y. Zabiri",
     "pos": "DEL",
-    "value": 90623222,
+    "value": 91046749,
     "points": 107,
-    "clause": 90623222
+    "clause": 91046749
+   },
+   {
+    "id": "2520",
+    "name": "Roberto",
+    "pos": "DEL",
+    "value": 49760505,
+    "points": 85,
+    "clause": 49760505
    },
    {
     "id": "2522",
     "name": "Raphinha",
     "pos": "DEL",
-    "value": 176193730,
+    "value": 178245434,
     "points": 200,
-    "clause": 176193730
+    "clause": 178245434
    }
   ],
   "37024497": [
@@ -453,7 +429,7 @@
     "id": "2321",
     "name": "J. Musso",
     "pos": "POR",
-    "value": 766775,
+    "value": 764213,
     "points": 0,
     "clause": 12185628
    },
@@ -477,15 +453,15 @@
     "id": "2479",
     "name": "Kike Salas",
     "pos": "DEF",
-    "value": 51453240,
-    "points": 71,
-    "clause": 51453240
+    "value": 52065839,
+    "points": 82,
+    "clause": 52065839
    },
    {
     "id": "2936",
     "name": "Egiluz",
     "pos": "DEF",
-    "value": 701269,
+    "value": 701327,
     "points": 0,
     "clause": 1000000
    },
@@ -493,7 +469,7 @@
     "id": "1029",
     "name": "Álvaro García",
     "pos": "MED",
-    "value": 7056020,
+    "value": 7168638,
     "points": 56,
     "clause": 23204656
    },
@@ -501,7 +477,7 @@
     "id": "2338",
     "name": "Aimar",
     "pos": "MED",
-    "value": 2693820,
+    "value": 2832822,
     "points": 36,
     "clause": 29398281
    },
@@ -517,7 +493,7 @@
     "id": "3035",
     "name": "Izan M.",
     "pos": "MED",
-    "value": 880304,
+    "value": 873201,
     "points": 18,
     "clause": 13630301
    },
@@ -525,9 +501,9 @@
     "id": "3083",
     "name": "Nico Williams",
     "pos": "DEL",
-    "value": 99389078,
+    "value": 99291583,
     "points": 89,
-    "clause": 99389078
+    "clause": 99291583
    }
   ],
   "39060670": [
@@ -535,7 +511,7 @@
     "id": "3018",
     "name": "Eriksson",
     "pos": "POR",
-    "value": 732182,
+    "value": 731004,
     "points": 0,
     "clause": 4064790
    },
@@ -543,15 +519,15 @@
     "id": "2429",
     "name": "Fran García",
     "pos": "DEF",
-    "value": 17509631,
+    "value": 17281021,
     "points": 44,
-    "clause": 17509631
+    "clause": 17378125
    },
    {
     "id": "2533",
     "name": "Á. Carreras",
     "pos": "DEF",
-    "value": 2738321,
+    "value": 2679355,
     "points": 32,
     "clause": 18117700
    },
@@ -559,7 +535,7 @@
     "id": "3107",
     "name": "Konaté",
     "pos": "DEF",
-    "value": 43956642,
+    "value": 43010710,
     "points": 56,
     "clause": 48629681
    },
@@ -567,7 +543,7 @@
     "id": "581",
     "name": "Rioja",
     "pos": "MED",
-    "value": 3544986,
+    "value": 3483375,
     "points": 44,
     "clause": 16602023
    },
@@ -575,7 +551,7 @@
     "id": "3133",
     "name": "Mangala",
     "pos": "MED",
-    "value": 3396754,
+    "value": 3342042,
     "points": 42,
     "clause": 17601283
    },
@@ -583,7 +559,7 @@
     "id": "3140",
     "name": "Juan Cruz",
     "pos": "MED",
-    "value": 1084816,
+    "value": 1069532,
     "points": 17,
     "clause": 23024938
    },
@@ -591,7 +567,7 @@
     "id": "3199",
     "name": "F. Bernal",
     "pos": "MED",
-    "value": 2683782,
+    "value": 2618604,
     "points": 24,
     "clause": 18068656
    },
@@ -599,7 +575,7 @@
     "id": "3183",
     "name": "Dubasin",
     "pos": "DEL",
-    "value": 1481096,
+    "value": 1449961,
     "points": 35,
     "clause": 21876583
    },
@@ -607,7 +583,7 @@
     "id": "3210",
     "name": "Gordon",
     "pos": "DEL",
-    "value": 61651451,
+    "value": 63635185,
     "points": 90,
     "clause": 69398702
    }
@@ -908,10 +884,299 @@
     "date": "2026-12-07T21:00:00+01:00",
     "local": "Sevilla FC",
     "visitor": "Málaga CF",
-    "ls": null,
-    "vs": null,
-    "state": 1,
-    "players": []
+    "ls": 6,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "3117",
+      "name": "Vargas",
+      "points": 15,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2454",
+      "name": "Ejuke",
+      "points": 13,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2479",
+      "name": "Kike Salas",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2753",
+      "name": "Suazo",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3262",
+      "name": "Félix Correia",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3265",
+      "name": "Fofana",
+      "points": 9,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3266",
+      "name": "Stassin",
+      "points": 9,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2455",
+      "name": "Peque",
+      "points": 8,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3211",
+      "name": "Kochorashvili",
+      "points": 8,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "1147",
+      "name": "Juan Iglesias",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2456",
+      "name": "Isaac",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2680",
+      "name": "A. Castrín",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2453",
+      "name": "Agoumé",
+      "points": 5,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2959",
+      "name": "Luis García",
+      "points": 5,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2759",
+      "name": "Vlachodimos",
+      "points": 4,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3138",
+      "name": "Sangante",
+      "points": 1,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3145",
+      "name": "Robbie Ure",
+      "points": 1,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3034",
+      "name": "Joaquín",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3036",
+      "name": "Dani Lorenzo",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3045",
+      "name": "Niño",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2579",
+      "name": "Fran González",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2687",
+      "name": "Manu Bueno",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2790",
+      "name": "Cardoso",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2912",
+      "name": "Julio Díaz",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3175",
+      "name": "Guillén",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3314",
+      "name": "Scuri",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3322",
+      "name": "Adrian",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2398",
+      "name": "F. Calero",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3035",
+      "name": "Izan M.",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3038",
+      "name": "Rafa Rodríguez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3042",
+      "name": "Einar",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3048",
+      "name": "Ramon",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3050",
+      "name": "Jauregi",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3053",
+      "name": "Funes",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3057",
+      "name": "Carlos Lopez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3140",
+      "name": "Juan Cruz",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3204",
+      "name": "Juani",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3207",
+      "name": "P. Martínez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3312",
+      "name": "Óscar",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2525",
+      "name": "Salinas",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3054",
+      "name": "Recio",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3072",
+      "name": "Larrubia",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3132",
+      "name": "J. Berrocal",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3274",
+      "name": "Cajuste",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3037",
+      "name": "C. Puga",
+      "points": -2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3070",
+      "name": "Chupe",
+      "points": -2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3039",
+      "name": "Murillo",
+      "points": -3,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3040",
+      "name": "A. Herrero",
+      "points": -3,
+      "club": "Málaga CF"
+     }
+    ]
    },
    {
     "id": "143",
