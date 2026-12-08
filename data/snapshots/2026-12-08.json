@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "taken_at": "2026-12-08T06:20:50.541972+00:00",
+ "taken_at": "2026-12-08T18:18:34.802491+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 16,
@@ -12,7 +12,7 @@
    "manager": "Al-SanJuanitoFC",
    "points": 731,
    "week_points": 68,
-   "value": 444772068,
+   "value": 449846844,
    "position": 1,
    "prev_position": 1
   },
@@ -68,14 +68,6 @@
     "clause": 26647235
    },
    {
-    "id": "2742",
-    "name": "Nacho Perez",
-    "pos": "DEF",
-    "value": 1543401,
-    "points": 49,
-    "clause": 1543401
-   },
-   {
     "id": "2604",
     "name": "Carreira",
     "pos": "DEF",
@@ -84,12 +76,12 @@
     "clause": 5371965
    },
    {
-    "id": "2414",
-    "name": "Bellerín",
+    "id": "2785",
+    "name": "Riedel",
     "pos": "DEF",
-    "value": 11148899,
-    "points": 50,
-    "clause": 11561751
+    "value": 2721682,
+    "points": 51,
+    "clause": 12866248
    },
    {
     "id": "2714",
@@ -100,12 +92,36 @@
     "clause": 5368294
    },
    {
-    "id": "2785",
-    "name": "Riedel",
+    "id": "2742",
+    "name": "Nacho Perez",
     "pos": "DEF",
-    "value": 2721682,
-    "points": 51,
-    "clause": 12866248
+    "value": 1543401,
+    "points": 49,
+    "clause": 1543401
+   },
+   {
+    "id": "3184",
+    "name": "H. Rincón",
+    "pos": "DEF",
+    "value": 2478239,
+    "points": 43,
+    "clause": 2478239
+   },
+   {
+    "id": "3174",
+    "name": "Mandi",
+    "pos": "DEF",
+    "value": 4328691,
+    "points": 44,
+    "clause": 4442114
+   },
+   {
+    "id": "2414",
+    "name": "Bellerín",
+    "pos": "DEF",
+    "value": 11148899,
+    "points": 50,
+    "clause": 11561751
    },
    {
     "id": "1930",
@@ -122,22 +138,6 @@
     "value": 113142535,
     "points": 129,
     "clause": 113142535
-   },
-   {
-    "id": "3174",
-    "name": "Mandi",
-    "pos": "DEF",
-    "value": 4328691,
-    "points": 44,
-    "clause": 4442114
-   },
-   {
-    "id": "3184",
-    "name": "H. Rincón",
-    "pos": "DEF",
-    "value": 2478239,
-    "points": 43,
-    "clause": 2478239
    },
    {
     "id": "2868",
@@ -170,6 +170,14 @@
     "value": 78723078,
     "points": 91,
     "clause": 78723078
+   },
+   {
+    "id": "2382",
+    "name": "Isi",
+    "pos": "MED",
+    "value": 5074776,
+    "points": 37,
+    "clause": 5500000
    },
    {
     "id": "927",

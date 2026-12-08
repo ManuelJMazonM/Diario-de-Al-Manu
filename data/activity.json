@@ -1,5 +1,15 @@
 [
  {
+  "id": "137858894",
+  "type": "fichaje",
+  "date": "2026-12-08T16:00:38+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "Isi",
+  "player_id": "2382",
+  "amount": 5500000
+ },
+ {
   "id": "136116399",
   "type": "alineacion_incorrecta",
   "date": "2026-12-08T04:27:07+01:00",
