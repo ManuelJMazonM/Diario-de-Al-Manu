@@ -1,0 +1,3570 @@
+{
+ "date": "2026-12-08",
+ "taken_at": "2026-12-08T06:20:50.541972+00:00",
+ "league_id": "017729275",
+ "league_name": "SUPER LIGA RIVES 26-27",
+ "week": 16,
+ "points_week": 15,
+ "standing": [
+  {
+   "team_id": "37020164",
+   "team": "Al-SanJuanitoFC",
+   "manager": "Al-SanJuanitoFC",
+   "points": 731,
+   "week_points": 68,
+   "value": 444772068,
+   "position": 1,
+   "prev_position": 1
+  },
+  {
+   "team_id": "37020040",
+   "team": "Al-Ilitihad del segu",
+   "manager": "Al-Ilitihad del segu",
+   "points": 644,
+   "week_points": 41,
+   "value": 374475073,
+   "position": 2,
+   "prev_position": 2
+  },
+  {
+   "team_id": "37006883",
+   "team": "Al-Moradí CF",
+   "manager": "Al-Moradí CF",
+   "points": 632,
+   "week_points": 47,
+   "value": 814478400,
+   "position": 3,
+   "prev_position": 3
+  },
+  {
+   "team_id": "37024497",
+   "team": "Al-Malumitas FC",
+   "manager": "Al-Malumitas FC",
+   "points": 104,
+   "week_points": 0,
+   "value": 178130109,
+   "position": 4,
+   "prev_position": 4
+  },
+  {
+   "team_id": "39060670",
+   "team": "EnriqueVeteYa69",
+   "manager": "EnriqueVeteYa69",
+   "points": 21,
+   "week_points": 0,
+   "value": 139300789,
+   "position": 5,
+   "prev_position": 5
+  }
+ ],
+ "squads": {
+  "37020164": [
+   {
+    "id": "2755",
+    "name": "Ryan",
+    "pos": "POR",
+    "value": 14983020,
+    "points": 97,
+    "clause": 26647235
+   },
+   {
+    "id": "2742",
+    "name": "Nacho Perez",
+    "pos": "DEF",
+    "value": 1543401,
+    "points": 49,
+    "clause": 1543401
+   },
+   {
+    "id": "2604",
+    "name": "Carreira",
+    "pos": "DEF",
+    "value": 4296584,
+    "points": 44,
+    "clause": 5371965
+   },
+   {
+    "id": "2414",
+    "name": "Bellerín",
+    "pos": "DEF",
+    "value": 11148899,
+    "points": 50,
+    "clause": 11561751
+   },
+   {
+    "id": "2714",
+    "name": "Javi Rueda",
+    "pos": "DEF",
+    "value": 3318194,
+    "points": 37,
+    "clause": 5368294
+   },
+   {
+    "id": "2785",
+    "name": "Riedel",
+    "pos": "DEF",
+    "value": 2721682,
+    "points": 51,
+    "clause": 12866248
+   },
+   {
+    "id": "1930",
+    "name": "El Hilali",
+    "pos": "DEF",
+    "value": 34156327,
+    "points": 74,
+    "clause": 36180862
+   },
+   {
+    "id": "3155",
+    "name": "Grimaldo",
+    "pos": "DEF",
+    "value": 113142535,
+    "points": 129,
+    "clause": 113142535
+   },
+   {
+    "id": "3174",
+    "name": "Mandi",
+    "pos": "DEF",
+    "value": 4328691,
+    "points": 44,
+    "clause": 4442114
+   },
+   {
+    "id": "3184",
+    "name": "H. Rincón",
+    "pos": "DEF",
+    "value": 2478239,
+    "points": 43,
+    "clause": 2478239
+   },
+   {
+    "id": "2868",
+    "name": "Carlos Macià",
+    "pos": "MED",
+    "value": 827979,
+    "points": 36,
+    "clause": 1000000
+   },
+   {
+    "id": "2932",
+    "name": "Ángel Pérez",
+    "pos": "MED",
+    "value": 48825912,
+    "points": 93,
+    "clause": 48825912
+   },
+   {
+    "id": "2995",
+    "name": "Mario Soriano",
+    "pos": "MED",
+    "value": 45922320,
+    "points": 88,
+    "clause": 45922320
+   },
+   {
+    "id": "2464",
+    "name": "Pepelu",
+    "pos": "MED",
+    "value": 78723078,
+    "points": 91,
+    "clause": 78723078
+   },
+   {
+    "id": "927",
+    "name": "Berenguer",
+    "pos": "DEL",
+    "value": 73570977,
+    "points": 99,
+    "clause": 73570977
+   },
+   {
+    "id": "3129",
+    "name": "Carlos Espí",
+    "pos": "DEL",
+    "value": 4784230,
+    "points": 35,
+    "clause": 16491296
+   }
+  ],
+  "37020040": [
+   {
+    "id": "3040",
+    "name": "A. Herrero",
+    "pos": "POR",
+    "value": 10080963,
+    "points": 57,
+    "clause": 10080963
+   },
+   {
+    "id": "2963",
+    "name": "Quagliata",
+    "pos": "DEF",
+    "value": 3611071,
+    "points": 56,
+    "clause": 3611071
+   },
+   {
+    "id": "2596",
+    "name": "V. Chust",
+    "pos": "DEF",
+    "value": 7443215,
+    "points": 59,
+    "clause": 9127350
+   },
+   {
+    "id": "2938",
+    "name": "Koski",
+    "pos": "DEF",
+    "value": 35127247,
+    "points": 77,
+    "clause": 35127247
+   },
+   {
+    "id": "3263",
+    "name": "Revivo",
+    "pos": "DEF",
+    "value": 14271018,
+    "points": 70,
+    "clause": 14271018
+   },
+   {
+    "id": "3284",
+    "name": "Carvajal",
+    "pos": "DEF",
+    "value": 5233300,
+    "points": 4,
+    "clause": 6557140
+   },
+   {
+    "id": "1337",
+    "name": "Tenaglia",
+    "pos": "DEF",
+    "value": 17928284,
+    "points": 67,
+    "clause": 29318523
+   },
+   {
+    "id": "3099",
+    "name": "Fornals",
+    "pos": "MED",
+    "value": 53298248,
+    "points": 88,
+    "clause": 53298248
+   },
+   {
+    "id": "3100",
+    "name": "Pedri",
+    "pos": "MED",
+    "value": 107839725,
+    "points": 99,
+    "clause": 107839725
+   },
+   {
+    "id": "3036",
+    "name": "Dani Lorenzo",
+    "pos": "MED",
+    "value": 5491591,
+    "points": 47,
+    "clause": 9499986
+   },
+   {
+    "id": "3108",
+    "name": "Aubameyang",
+    "pos": "DEL",
+    "value": 75574473,
+    "points": 86,
+    "clause": 126250095
+   },
+   {
+    "id": "3262",
+    "name": "Félix Correia",
+    "pos": "DEL",
+    "value": 22355462,
+    "points": 84,
+    "clause": 22355462
+   },
+   {
+    "id": "2962",
+    "name": "Luismi Cruz",
+    "pos": "DEL",
+    "value": 7498295,
+    "points": 64,
+    "clause": 13329565
+   },
+   {
+    "id": "2303",
+    "name": "I. Romero",
+    "pos": "DEL",
+    "value": 5593761,
+    "points": 63,
+    "clause": 6200000
+   },
+   {
+    "id": "2712",
+    "name": "Pablo García",
+    "pos": "DEL",
+    "value": 3128420,
+    "points": 52,
+    "clause": 3128420
+   }
+  ],
+  "37006883": [
+   {
+    "id": "988",
+    "name": "Sivera",
+    "pos": "POR",
+    "value": 24227235,
+    "points": 106,
+    "clause": 47037289
+   },
+   {
+    "id": "204",
+    "name": "Aitor Fdez",
+    "pos": "POR",
+    "value": 895360,
+    "points": 27,
+    "clause": 1000000
+   },
+   {
+    "id": "2530",
+    "name": "Huijsen",
+    "pos": "DEF",
+    "value": 70858612,
+    "points": 92,
+    "clause": 70858612
+   },
+   {
+    "id": "2525",
+    "name": "Salinas",
+    "pos": "DEF",
+    "value": 728560,
+    "points": 25,
+    "clause": 1000000
+   },
+   {
+    "id": "3068",
+    "name": "Cabrera",
+    "pos": "DEF",
+    "value": 28534858,
+    "points": 72,
+    "clause": 28534858
+   },
+   {
+    "id": "3026",
+    "name": "Pablo Ramón",
+    "pos": "DEF",
+    "value": 2531796,
+    "points": 52,
+    "clause": 2531796
+   },
+   {
+    "id": "3082",
+    "name": "Lejeune",
+    "pos": "DEF",
+    "value": 17095080,
+    "points": 58,
+    "clause": 17095080
+   },
+   {
+    "id": "3101",
+    "name": "Bellingham",
+    "pos": "MED",
+    "value": 162072023,
+    "points": 141,
+    "clause": 162072023
+   },
+   {
+    "id": "2556",
+    "name": "Buchanan",
+    "pos": "MED",
+    "value": 10405141,
+    "points": 51,
+    "clause": 10405141
+   },
+   {
+    "id": "1674",
+    "name": "Arda Güler",
+    "pos": "MED",
+    "value": 156465234,
+    "points": 166,
+    "clause": 156465234
+   },
+   {
+    "id": "652",
+    "name": "Rubén García",
+    "pos": "MED",
+    "value": 21611813,
+    "points": 76,
+    "clause": 21611813
+   },
+   {
+    "id": "3152",
+    "name": "Y. Zabiri",
+    "pos": "DEL",
+    "value": 91046749,
+    "points": 107,
+    "clause": 91046749
+   },
+   {
+    "id": "2520",
+    "name": "Roberto",
+    "pos": "DEL",
+    "value": 49760505,
+    "points": 85,
+    "clause": 49760505
+   },
+   {
+    "id": "2522",
+    "name": "Raphinha",
+    "pos": "DEL",
+    "value": 178245434,
+    "points": 200,
+    "clause": 178245434
+   }
+  ],
+  "37024497": [
+   {
+    "id": "2321",
+    "name": "J. Musso",
+    "pos": "POR",
+    "value": 764213,
+    "points": 0,
+    "clause": 12185628
+   },
+   {
+    "id": "2325",
+    "name": "Molina",
+    "pos": "DEF",
+    "value": 5057075,
+    "points": 0,
+    "clause": 8927945
+   },
+   {
+    "id": "2356",
+    "name": "R. Araujo",
+    "pos": "DEF",
+    "value": 4635257,
+    "points": 0,
+    "clause": 12349753
+   },
+   {
+    "id": "2479",
+    "name": "Kike Salas",
+    "pos": "DEF",
+    "value": 52065839,
+    "points": 82,
+    "clause": 52065839
+   },
+   {
+    "id": "2936",
+    "name": "Egiluz",
+    "pos": "DEF",
+    "value": 701327,
+    "points": 0,
+    "clause": 1000000
+   },
+   {
+    "id": "1029",
+    "name": "Álvaro García",
+    "pos": "MED",
+    "value": 7168638,
+    "points": 56,
+    "clause": 23204656
+   },
+   {
+    "id": "2338",
+    "name": "Aimar",
+    "pos": "MED",
+    "value": 2832822,
+    "points": 36,
+    "clause": 29398281
+   },
+   {
+    "id": "2553",
+    "name": "Almada",
+    "pos": "MED",
+    "value": 5800439,
+    "points": 0,
+    "clause": 14194478
+   },
+   {
+    "id": "3035",
+    "name": "Izan M.",
+    "pos": "MED",
+    "value": 873201,
+    "points": 18,
+    "clause": 13630301
+   },
+   {
+    "id": "3083",
+    "name": "Nico Williams",
+    "pos": "DEL",
+    "value": 99291583,
+    "points": 89,
+    "clause": 99291583
+   }
+  ],
+  "39060670": [
+   {
+    "id": "3018",
+    "name": "Eriksson",
+    "pos": "POR",
+    "value": 731004,
+    "points": 0,
+    "clause": 4064790
+   },
+   {
+    "id": "2429",
+    "name": "Fran García",
+    "pos": "DEF",
+    "value": 17281021,
+    "points": 44,
+    "clause": 17378125
+   },
+   {
+    "id": "2533",
+    "name": "Á. Carreras",
+    "pos": "DEF",
+    "value": 2679355,
+    "points": 32,
+    "clause": 18117700
+   },
+   {
+    "id": "3107",
+    "name": "Konaté",
+    "pos": "DEF",
+    "value": 43010710,
+    "points": 56,
+    "clause": 48629681
+   },
+   {
+    "id": "581",
+    "name": "Rioja",
+    "pos": "MED",
+    "value": 3483375,
+    "points": 44,
+    "clause": 16602023
+   },
+   {
+    "id": "3133",
+    "name": "Mangala",
+    "pos": "MED",
+    "value": 3342042,
+    "points": 42,
+    "clause": 17601283
+   },
+   {
+    "id": "3140",
+    "name": "Juan Cruz",
+    "pos": "MED",
+    "value": 1069532,
+    "points": 17,
+    "clause": 23024938
+   },
+   {
+    "id": "3199",
+    "name": "F. Bernal",
+    "pos": "MED",
+    "value": 2618604,
+    "points": 24,
+    "clause": 18068656
+   },
+   {
+    "id": "3183",
+    "name": "Dubasin",
+    "pos": "DEL",
+    "value": 1449961,
+    "points": 35,
+    "clause": 21876583
+   },
+   {
+    "id": "3210",
+    "name": "Gordon",
+    "pos": "DEL",
+    "value": 63635185,
+    "points": 90,
+    "clause": 69398702
+   }
+  ]
+ },
+ "jornada": {
+  "week": 15,
+  "matches": [
+   {
+    "id": "141",
+    "date": "2026-12-05T18:30:00+01:00",
+    "local": "Villarreal CF",
+    "visitor": "Real Sociedad",
+    "ls": 3,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "3086",
+      "name": "Moleiro",
+      "points": 13,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2473",
+      "name": "Gueye",
+      "points": 11,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2771",
+      "name": "Mikautadze",
+      "points": 11,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2614",
+      "name": "C. Romero",
+      "points": 10,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2444",
+      "name": "Sucic",
+      "points": 8,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2504",
+      "name": "Ayoze",
+      "points": 7,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3091",
+      "name": "Oyarzabal",
+      "points": 6,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1849",
+      "name": "Iñigo Perez",
+      "points": 5,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1959",
+      "name": "Mouriño",
+      "points": 5,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2469",
+      "name": "Costa",
+      "points": 5,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2868",
+      "name": "Carlos Macià",
+      "points": 5,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2934",
+      "name": "Freeman",
+      "points": 5,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2443",
+      "name": "Aramburu",
+      "points": 5,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2556",
+      "name": "Buchanan",
+      "points": 4,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2761",
+      "name": "Oluwaseyi",
+      "points": 4,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "274",
+      "name": "Remiro",
+      "points": 4,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3130",
+      "name": "Gulácsi",
+      "points": 3,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1989",
+      "name": "Sergio Gómez",
+      "points": 3,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2621",
+      "name": "Gorrotxa",
+      "points": 3,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2665",
+      "name": "Marín",
+      "points": 3,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "356",
+      "name": "Gerard",
+      "points": 2,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1031",
+      "name": "Comesaña",
+      "points": 2,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2448",
+      "name": "Oskarsson",
+      "points": 2,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3316",
+      "name": "Diaz",
+      "points": 2,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1614",
+      "name": "Cardona",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3173",
+      "name": "Cheikh Thiam",
+      "points": 1,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "1215",
+      "name": "Turrientes",
+      "points": 1,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2446",
+      "name": "Zakharyan",
+      "points": 1,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2656",
+      "name": "Jon Martin",
+      "points": 1,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3238",
+      "name": "M. Sarr",
+      "points": 1,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2467",
+      "name": "Júnior R.",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2696",
+      "name": "Ruben",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "2698",
+      "name": "Pau Navarro",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3087",
+      "name": "Pepe",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "3279",
+      "name": "Bonafé",
+      "points": 0,
+      "club": "Villarreal CF"
+     },
+     {
+      "id": "265",
+      "name": "Zubeldia",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "1197",
+      "name": "Kubo",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2435",
+      "name": "Marrero",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2438",
+      "name": "Aihen",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2439",
+      "name": "Pacheco",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2772",
+      "name": "C. Soler",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2818",
+      "name": "Hector Fort",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2836",
+      "name": "Lebarbier",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2869",
+      "name": "Matarazzo",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "2955",
+      "name": "Ochieng",
+      "points": 0,
+      "club": "Real Sociedad"
+     },
+     {
+      "id": "3085",
+      "name": "Guedes",
+      "points": 0,
+      "club": "Real Sociedad"
+     }
+    ]
+   },
+   {
+    "id": "142",
+    "date": "2026-12-07T21:00:00+01:00",
+    "local": "Sevilla FC",
+    "visitor": "Málaga CF",
+    "ls": 6,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "3117",
+      "name": "Vargas",
+      "points": 15,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2454",
+      "name": "Ejuke",
+      "points": 13,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2479",
+      "name": "Kike Salas",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2753",
+      "name": "Suazo",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3262",
+      "name": "Félix Correia",
+      "points": 11,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3265",
+      "name": "Fofana",
+      "points": 9,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3266",
+      "name": "Stassin",
+      "points": 9,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2455",
+      "name": "Peque",
+      "points": 8,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3211",
+      "name": "Kochorashvili",
+      "points": 8,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "1147",
+      "name": "Juan Iglesias",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2456",
+      "name": "Isaac",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2680",
+      "name": "A. Castrín",
+      "points": 7,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2453",
+      "name": "Agoumé",
+      "points": 5,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2959",
+      "name": "Luis García",
+      "points": 5,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2759",
+      "name": "Vlachodimos",
+      "points": 4,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3138",
+      "name": "Sangante",
+      "points": 1,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3145",
+      "name": "Robbie Ure",
+      "points": 1,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3034",
+      "name": "Joaquín",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3036",
+      "name": "Dani Lorenzo",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3045",
+      "name": "Niño",
+      "points": 1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2579",
+      "name": "Fran González",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2687",
+      "name": "Manu Bueno",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2790",
+      "name": "Cardoso",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2912",
+      "name": "Julio Díaz",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3175",
+      "name": "Guillén",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3314",
+      "name": "Scuri",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "3322",
+      "name": "Adrian",
+      "points": 0,
+      "club": "Sevilla FC"
+     },
+     {
+      "id": "2398",
+      "name": "F. Calero",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3035",
+      "name": "Izan M.",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3038",
+      "name": "Rafa Rodríguez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3042",
+      "name": "Einar",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3048",
+      "name": "Ramon",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3050",
+      "name": "Jauregi",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3053",
+      "name": "Funes",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3057",
+      "name": "Carlos Lopez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3140",
+      "name": "Juan Cruz",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3204",
+      "name": "Juani",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3207",
+      "name": "P. Martínez",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3312",
+      "name": "Óscar",
+      "points": 0,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "2525",
+      "name": "Salinas",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3054",
+      "name": "Recio",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3072",
+      "name": "Larrubia",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3132",
+      "name": "J. Berrocal",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3274",
+      "name": "Cajuste",
+      "points": -1,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3037",
+      "name": "C. Puga",
+      "points": -2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3070",
+      "name": "Chupe",
+      "points": -2,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3039",
+      "name": "Murillo",
+      "points": -3,
+      "club": "Málaga CF"
+     },
+     {
+      "id": "3040",
+      "name": "A. Herrero",
+      "points": -3,
+      "club": "Málaga CF"
+     }
+    ]
+   },
+   {
+    "id": "143",
+    "date": "2026-12-05T16:15:00+01:00",
+    "local": "Rayo Vallecano",
+    "visitor": "Levante UD",
+    "ls": 2,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "886",
+      "name": "De Frutos",
+      "points": 15,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "1029",
+      "name": "Álvaro García",
+      "points": 13,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3082",
+      "name": "Lejeune",
+      "points": 10,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3081",
+      "name": "Ratiu",
+      "points": 9,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2300",
+      "name": "Dela",
+      "points": 9,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2383",
+      "name": "Pathé I. Ciss",
+      "points": 8,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2384",
+      "name": "Unai Lopez",
+      "points": 8,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2700",
+      "name": "Etta Eyong",
+      "points": 8,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2382",
+      "name": "Isi",
+      "points": 7,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3267",
+      "name": "Emil Audero",
+      "points": 7,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3230",
+      "name": "Thiago",
+      "points": 6,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2385",
+      "name": "Pedro Díaz",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3097",
+      "name": "Beñat",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3244",
+      "name": "G. Bouaré",
+      "points": 5,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2755",
+      "name": "Ryan",
+      "points": 5,
+      "club": "Levante UD"
+     },
+     {
+      "id": "1056",
+      "name": "Pedrosa",
+      "points": 4,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2445",
+      "name": "Olasagasti",
+      "points": 3,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3165",
+      "name": "Marc Santos",
+      "points": 3,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2465",
+      "name": "Fran Pérez",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2798",
+      "name": "Alemâo",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3198",
+      "name": "Tsitaishvili",
+      "points": 2,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2302",
+      "name": "R. Brugué",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2303",
+      "name": "I. Romero",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3164",
+      "name": "Bardeli",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3174",
+      "name": "Mandi",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3228",
+      "name": "Requena",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3256",
+      "name": "Ratkov",
+      "points": 2,
+      "club": "Levante UD"
+     },
+     {
+      "id": "1103",
+      "name": "Óscar Valentín",
+      "points": 1,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2673",
+      "name": "Paco Cortes",
+      "points": 1,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2742",
+      "name": "Nacho Perez",
+      "points": 1,
+      "club": "Levante UD"
+     },
+     {
+      "id": "1121",
+      "name": "Balliu",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2378",
+      "name": "D. Cárdenas",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2386",
+      "name": "Nteka",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2678",
+      "name": "J. Vertrouwd",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2813",
+      "name": "Rayane",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3146",
+      "name": "Kumbulla",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "3157",
+      "name": "Pelayo",
+      "points": 0,
+      "club": "Rayo Vallecano"
+     },
+     {
+      "id": "2395",
+      "name": "Hugo Sotelo",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2666",
+      "name": "P. Campos",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2667",
+      "name": "A. Primo",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2877",
+      "name": "Luís Castro",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3111",
+      "name": "Cabello",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3227",
+      "name": "Ifeanyi Ndukwe",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3229",
+      "name": "Yanis Musuayi",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "3246",
+      "name": "Axel Tape",
+      "points": 0,
+      "club": "Levante UD"
+     },
+     {
+      "id": "2670",
+      "name": "Víctor G.",
+      "points": -1,
+      "club": "Levante UD"
+     }
+    ]
+   },
+   {
+    "id": "144",
+    "date": "2026-12-05T14:00:00+01:00",
+    "local": "R. Racing Club",
+    "visitor": "RC Deportivo",
+    "ls": 1,
+    "vs": 2,
+    "state": 7,
+    "players": [
+     {
+      "id": "2963",
+      "name": "Quagliata",
+      "points": 17,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3125",
+      "name": "Canales",
+      "points": 12,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3108",
+      "name": "Aubameyang",
+      "points": 12,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2362",
+      "name": "M. Casadó",
+      "points": 7,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3109",
+      "name": "Leo Román",
+      "points": 7,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3119",
+      "name": "Amatucci",
+      "points": 7,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3247",
+      "name": "Iker Luque",
+      "points": 5,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3261",
+      "name": "Belocian",
+      "points": 5,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "2986",
+      "name": "Antonio Hidalgo",
+      "points": 5,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2995",
+      "name": "Mario Soriano",
+      "points": 5,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "1219",
+      "name": "Agirrezabala",
+      "points": 4,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3253",
+      "name": "Aaron",
+      "points": 4,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "2324",
+      "name": "Giménez",
+      "points": 4,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2965",
+      "name": "M. Loureiro",
+      "points": 4,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2973",
+      "name": "Bil Nsongo",
+      "points": 4,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2976",
+      "name": "A. Alti",
+      "points": 4,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2994",
+      "name": "Mella",
+      "points": 4,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "1529",
+      "name": "Almeida",
+      "points": 3,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3002",
+      "name": "Iñigo Vicente",
+      "points": 3,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3139",
+      "name": "Pedro Felipe",
+      "points": 3,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3011",
+      "name": "Jorge Salinas",
+      "points": 2,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3022",
+      "name": "Villalibre",
+      "points": 2,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3152",
+      "name": "Y. Zabiri",
+      "points": 2,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3212",
+      "name": "Hugo Pérez",
+      "points": 2,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "2962",
+      "name": "Luismi Cruz",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2977",
+      "name": "Riki",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2991",
+      "name": "D. Villares",
+      "points": 2,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3007",
+      "name": "Arana",
+      "points": 1,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3026",
+      "name": "Pablo Ramón",
+      "points": 1,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3205",
+      "name": "Iván Martín",
+      "points": 1,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "2990",
+      "name": "Ximo Navarro",
+      "points": 1,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3000",
+      "name": "Iñigo",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3004",
+      "name": "José Alberto",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3008",
+      "name": "Manu Hernando",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3015",
+      "name": "A. Vallecillo",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3017",
+      "name": "Guliashvili",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3018",
+      "name": "Eriksson",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3027",
+      "name": "Facu",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3163",
+      "name": "Caste",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "3234",
+      "name": "Matteo Prati",
+      "points": 0,
+      "club": "R. Racing Club"
+     },
+     {
+      "id": "2975",
+      "name": "A. Ferllo",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2980",
+      "name": "Eddahchouri",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2985",
+      "name": "Noubi",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "2987",
+      "name": "Comas",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3076",
+      "name": "Yeremay",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3142",
+      "name": "Angeliño",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3148",
+      "name": "Asp Jensen",
+      "points": 0,
+      "club": "RC Deportivo"
+     },
+     {
+      "id": "3249",
+      "name": "Adama Traoré",
+      "points": 0,
+      "club": "RC Deportivo"
+     }
+    ]
+   },
+   {
+    "id": "145",
+    "date": "2026-12-06T14:00:00+01:00",
+    "local": "C.A. Osasuna",
+    "visitor": "Elche CF",
+    "ls": 2,
+    "vs": 0,
+    "state": 7,
+    "players": [
+     {
+      "id": "2338",
+      "name": "Aimar",
+      "points": 14,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "644",
+      "name": "Sergio Herrera",
+      "points": 10,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "1033",
+      "name": "Catena",
+      "points": 10,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2923",
+      "name": "Raúl Moro",
+      "points": 10,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "3084",
+      "name": "Budimir",
+      "points": 10,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2366",
+      "name": "Diego Rico",
+      "points": 8,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2559",
+      "name": "V. Rosier",
+      "points": 8,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "637",
+      "name": "Moncayola",
+      "points": 7,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "1890",
+      "name": "Boyomo",
+      "points": 6,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "652",
+      "name": "Rubén García",
+      "points": 5,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "3285",
+      "name": "Arrasate",
+      "points": 5,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2596",
+      "name": "V. Chust",
+      "points": 4,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3074",
+      "name": "Germán V.",
+      "points": 4,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3182",
+      "name": "Lemar",
+      "points": 4,
+      "club": "Elche CF"
+     },
+     {
+      "id": "1730",
+      "name": "Iker Muñoz",
+      "points": 3,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "3252",
+      "name": "Del Castillo",
+      "points": 3,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2587",
+      "name": "Josan",
+      "points": 3,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2703",
+      "name": "Redondo",
+      "points": 3,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2780",
+      "name": "Grady Diangana",
+      "points": 3,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2337",
+      "name": "Kike Barja",
+      "points": 2,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2339",
+      "name": "Raúl",
+      "points": 2,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2348",
+      "name": "M. Aguado",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2601",
+      "name": "Martim Neto",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2613",
+      "name": "M. Dituro",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2933",
+      "name": "Cepeda",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2939",
+      "name": "G. Villar",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3147",
+      "name": "Fer Niño",
+      "points": 2,
+      "club": "Elche CF"
+     },
+     {
+      "id": "873",
+      "name": "Torró",
+      "points": 1,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2721",
+      "name": "A. Osambela",
+      "points": 1,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2958",
+      "name": "Morcillo",
+      "points": 1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3188",
+      "name": "E. Ponce",
+      "points": 1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3263",
+      "name": "Revivo",
+      "points": 1,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2336",
+      "name": "Herrando",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2723",
+      "name": "Mauro",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2846",
+      "name": "Arguibide",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2873",
+      "name": "Santos",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "3183",
+      "name": "Dubasin",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "3290",
+      "name": "Rafa Fdez.",
+      "points": 0,
+      "club": "C.A. Osasuna"
+     },
+     {
+      "id": "2294",
+      "name": "R.P. Bigas",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2715",
+      "name": "A. Iturbe",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2922",
+      "name": "Osorio",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3096",
+      "name": "Martín Anselmi",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3189",
+      "name": "Barzic",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3190",
+      "name": "Ali Houary",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "3268",
+      "name": "Lomonaco",
+      "points": 0,
+      "club": "Elche CF"
+     },
+     {
+      "id": "2949",
+      "name": "B. Sangare",
+      "points": -2,
+      "club": "Elche CF"
+     }
+    ]
+   },
+   {
+    "id": "146",
+    "date": "2026-12-06T18:30:00+01:00",
+    "local": "Getafe CF",
+    "visitor": "Valencia CF",
+    "ls": 0,
+    "vs": 3,
+    "state": 7,
+    "players": [
+     {
+      "id": "3075",
+      "name": "Javi Guerra",
+      "points": 20,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2588",
+      "name": "Danjuma",
+      "points": 17,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2403",
+      "name": "Copete",
+      "points": 12,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "1991",
+      "name": "Tárrega",
+      "points": 11,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2464",
+      "name": "Pepelu",
+      "points": 11,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2457",
+      "name": "Dimitrievski",
+      "points": 10,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "302",
+      "name": "Gayá",
+      "points": 9,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3236",
+      "name": "Arnau",
+      "points": 7,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3206",
+      "name": "Maffeo",
+      "points": 6,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2612",
+      "name": "Ugrinic",
+      "points": 5,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3283",
+      "name": "Javier Aguirre",
+      "points": 5,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3239",
+      "name": "Mayol",
+      "points": 4,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2617",
+      "name": "Sadiq",
+      "points": 3,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2640",
+      "name": "Mario Martín",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2736",
+      "name": "Davinchi",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3135",
+      "name": "Andrés Garcia",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3137",
+      "name": "Satriano",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3200",
+      "name": "Francho",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3254",
+      "name": "Iván Azón",
+      "points": 2,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "581",
+      "name": "Rioja",
+      "points": 2,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2546",
+      "name": "Foulquier",
+      "points": 2,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2511",
+      "name": "R. Terrats",
+      "points": 1,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "1191",
+      "name": "Hugo Duro",
+      "points": 1,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "184",
+      "name": "David Soria",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "1611",
+      "name": "Bordalás",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2363",
+      "name": "Letacek",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2452",
+      "name": "Gudelj",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2488",
+      "name": "B. Mayoral",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2662",
+      "name": "Risco",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2819",
+      "name": "Ferrer",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2924",
+      "name": "Zaid Romero",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3133",
+      "name": "Mangala",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3134",
+      "name": "Saba Sazonov",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3150",
+      "name": "Mojica",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "3154",
+      "name": "Enes Ünal",
+      "points": 0,
+      "club": "Getafe CF"
+     },
+     {
+      "id": "2458",
+      "name": "Diakhaby",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2560",
+      "name": "Raba",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2693",
+      "name": "Otorbi",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2748",
+      "name": "Aimar Blázquez",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3120",
+      "name": "De Haas",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3217",
+      "name": "Sato",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3232",
+      "name": "Van Oevelen",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "3250",
+      "name": "Harvey Elliott",
+      "points": 0,
+      "club": "Valencia CF"
+     },
+     {
+      "id": "2926",
+      "name": "Boselli",
+      "points": -3,
+      "club": "Getafe CF"
+     }
+    ]
+   },
+   {
+    "id": "147",
+    "date": "2026-12-05T21:00:00+01:00",
+    "local": "FC Barcelona",
+    "visitor": "Celta",
+    "ls": 4,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "2522",
+      "name": "Raphinha",
+      "points": 14,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2634",
+      "name": "Joan García",
+      "points": 11,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3209",
+      "name": "Adeyemi",
+      "points": 11,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3210",
+      "name": "Gordon",
+      "points": 11,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1221",
+      "name": "Gavi",
+      "points": 10,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2394",
+      "name": "Williot",
+      "points": 10,
+      "club": "Celta"
+     },
+     {
+      "id": "2354",
+      "name": "Eric",
+      "points": 9,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3208",
+      "name": "Rodri",
+      "points": 9,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1715",
+      "name": "Fermín",
+      "points": 8,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2906",
+      "name": "Cancelo",
+      "points": 6,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1775",
+      "name": "Cubarsí",
+      "points": 5,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1976",
+      "name": "Hansi Flick",
+      "points": 5,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2757",
+      "name": "Gerard Martín",
+      "points": 4,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2355",
+      "name": "Kounde",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3100",
+      "name": "Pedri",
+      "points": 3,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3092",
+      "name": "Olmo",
+      "points": 2,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3258",
+      "name": "Gabriel Jesus",
+      "points": 2,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2492",
+      "name": "Iago Aspas",
+      "points": 2,
+      "club": "Celta"
+     },
+     {
+      "id": "3240",
+      "name": "Driouech",
+      "points": 2,
+      "club": "Celta"
+     },
+     {
+      "id": "3224",
+      "name": "Brian Fariñas",
+      "points": 1,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2346",
+      "name": "Álvaro Núñez",
+      "points": 1,
+      "club": "Celta"
+     },
+     {
+      "id": "2397",
+      "name": "Pablo Durán",
+      "points": 1,
+      "club": "Celta"
+     },
+     {
+      "id": "1218",
+      "name": "Álex Balde",
+      "points": 0,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "2783",
+      "name": "Szczesny",
+      "points": 0,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3251",
+      "name": "Livakovic",
+      "points": 0,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3291",
+      "name": "Alex Campos",
+      "points": 0,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "3297",
+      "name": "Orian Goren",
+      "points": 0,
+      "club": "FC Barcelona"
+     },
+     {
+      "id": "1851",
+      "name": "Claudio Giraldez",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2206",
+      "name": "Yoel Lago",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2295",
+      "name": "Febas",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2390",
+      "name": "Starfelt",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2603",
+      "name": "Ferran Jutglà",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2607",
+      "name": "Ilaix Moriba",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2654",
+      "name": "El Abdellaoui",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2713",
+      "name": "Ionut Radu",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2954",
+      "name": "Antañón",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3071",
+      "name": "B. Iglesias",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3123",
+      "name": "Marcos Alonso",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "3196",
+      "name": "Bayindir",
+      "points": 0,
+      "club": "Celta"
+     },
+     {
+      "id": "2078",
+      "name": "Hugo Alvarez",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "2604",
+      "name": "Carreira",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "2913",
+      "name": "Burcio",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "3259",
+      "name": "Cáceres",
+      "points": -1,
+      "club": "Celta"
+     },
+     {
+      "id": "2074",
+      "name": "Javi Rodríguez",
+      "points": -2,
+      "club": "Celta"
+     },
+     {
+      "id": "2329",
+      "name": "Javi Galán",
+      "points": -3,
+      "club": "Celta"
+     },
+     {
+      "id": "2714",
+      "name": "Javi Rueda",
+      "points": -3,
+      "club": "Celta"
+     }
+    ]
+   },
+   {
+    "id": "148",
+    "date": "2026-12-06T21:00:00+01:00",
+    "local": "Atlético de Madrid",
+    "visitor": "Real Betis",
+    "ls": 5,
+    "vs": 6,
+    "state": 7,
+    "players": [
+     {
+      "id": "2626",
+      "name": "Deossa",
+      "points": 15,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3089",
+      "name": "Ez Abde",
+      "points": 14,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3255",
+      "name": "J. David",
+      "points": 13,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3099",
+      "name": "Fornals",
+      "points": 13,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3090",
+      "name": "Isco",
+      "points": 12,
+      "club": "Real Betis"
+     },
+     {
+      "id": "1210",
+      "name": "Giuliano",
+      "points": 11,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2770",
+      "name": "Antony",
+      "points": 8,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3088",
+      "name": "Julián Alvarez",
+      "points": 7,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2217",
+      "name": "Cucho",
+      "points": 7,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3231",
+      "name": "Parrott",
+      "points": 7,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2562",
+      "name": "Marc Pubill",
+      "points": 6,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3155",
+      "name": "Grimaldo",
+      "points": 6,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2414",
+      "name": "Bellerín",
+      "points": 5,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2580",
+      "name": "Pellegrini",
+      "points": 5,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3264",
+      "name": "Ceballos",
+      "points": 5,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2534",
+      "name": "Álex Baena",
+      "points": 4,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2326",
+      "name": "Koke",
+      "points": 3,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3193",
+      "name": "Kang-In Lee",
+      "points": 3,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3194",
+      "name": "Arnau Ortiz",
+      "points": 3,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2711",
+      "name": "Á. Ortiz",
+      "points": 2,
+      "club": "Real Betis"
+     },
+     {
+      "id": "1565",
+      "name": "Barrios",
+      "points": 1,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2480",
+      "name": "Johnny",
+      "points": 1,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2717",
+      "name": "R. Mendoza",
+      "points": 1,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2881",
+      "name": "D. Martínez",
+      "points": 1,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2418",
+      "name": "Marc Roca",
+      "points": 1,
+      "club": "Real Betis"
+     },
+     {
+      "id": "255",
+      "name": "Le Normand",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2321",
+      "name": "J. Musso",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2527",
+      "name": "Simeone",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2643",
+      "name": "Esquivel",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2944",
+      "name": "Obed Vargas",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3114",
+      "name": "Hjulmand",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3197",
+      "name": "Cuti Romero",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "3311",
+      "name": "Romeo",
+      "points": 0,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2415",
+      "name": "Llorente ",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2419",
+      "name": "Aitor Ruibal",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2429",
+      "name": "Fran García",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2468",
+      "name": "Diego Conde",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2543",
+      "name": "Natan",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2548",
+      "name": "Riquelme",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2609",
+      "name": "Valentín Gómez",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2627",
+      "name": "Junior",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2940",
+      "name": "Fidalgo",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "3199",
+      "name": "F. Bernal",
+      "points": 0,
+      "club": "Real Betis"
+     },
+     {
+      "id": "2541",
+      "name": "Á. Valles",
+      "points": -1,
+      "club": "Real Betis"
+     },
+     {
+      "id": "67",
+      "name": "Marcos Llorente",
+      "points": -2,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2322",
+      "name": "Oblak",
+      "points": -2,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "2561",
+      "name": "Hancko",
+      "points": -3,
+      "club": "Atlético de Madrid"
+     },
+     {
+      "id": "121",
+      "name": "Bartra",
+      "points": -4,
+      "club": "Real Betis"
+     }
+    ]
+   },
+   {
+    "id": "149",
+    "date": "2026-12-06T16:15:00+01:00",
+    "local": "Athletic Club",
+    "visitor": "Real Madrid",
+    "ls": 1,
+    "vs": 1,
+    "state": 7,
+    "players": [
+     {
+      "id": "3065",
+      "name": "Laporte",
+      "points": 14,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2530",
+      "name": "Huijsen",
+      "points": 12,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "68",
+      "name": "Unai Simón",
+      "points": 9,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "927",
+      "name": "Berenguer",
+      "points": 9,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3106",
+      "name": "Cucurella",
+      "points": 6,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3143",
+      "name": "Diomande",
+      "points": 6,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "74",
+      "name": "Yuri",
+      "points": 5,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "230",
+      "name": "Courtois",
+      "points": 5,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "1674",
+      "name": "Arda Güler",
+      "points": 5,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2428",
+      "name": "Rüdiger",
+      "points": 5,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2430",
+      "name": "Valverde",
+      "points": 5,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3101",
+      "name": "Bellingham",
+      "points": 4,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3102",
+      "name": "Vini Jr.",
+      "points": 4,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2315",
+      "name": "Paredes",
+      "points": 3,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2549",
+      "name": "Navarro",
+      "points": 3,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3023",
+      "name": "Peio Canales",
+      "points": 3,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3184",
+      "name": "H. Rincón",
+      "points": 3,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "1300",
+      "name": "Camavinga",
+      "points": 3,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "91",
+      "name": "Iñaki Williams",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2318",
+      "name": "O. Sancet",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2335",
+      "name": "Areso",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3083",
+      "name": "Nico Williams",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3094",
+      "name": "Edin Terzic",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3295",
+      "name": "Vizcay",
+      "points": 2,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3080",
+      "name": "Dumfries",
+      "points": 2,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3093",
+      "name": "Mourinho",
+      "points": 2,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3129",
+      "name": "Carlos Espí",
+      "points": 2,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3185",
+      "name": "Gerenabarrena",
+      "points": 1,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3103",
+      "name": "Mbappé",
+      "points": 1,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "77",
+      "name": "Yeray",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "1787",
+      "name": "Prados",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2040",
+      "name": "Jauregizar",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2501",
+      "name": "Nico Serrano",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2644",
+      "name": "Padilla",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2645",
+      "name": "Rego",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3122",
+      "name": "Djalo",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3213",
+      "name": "Johaneko",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "3323",
+      "name": "Larrea",
+      "points": 0,
+      "club": "Athletic Club"
+     },
+     {
+      "id": "2423",
+      "name": "Lunin",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2425",
+      "name": "F. Mendy",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2426",
+      "name": "E. Militão",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2431",
+      "name": "Brahim",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2531",
+      "name": "Trent",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2533",
+      "name": "Á. Carreras",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "2735",
+      "name": "Thiago Pitarch",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3112",
+      "name": "Endrick",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "3116",
+      "name": "Bernardo Silva",
+      "points": 0,
+      "club": "Real Madrid"
+     },
+     {
+      "id": "1480",
+      "name": "Tchouaméni",
+      "points": -1,
+      "club": "Real Madrid"
+     }
+    ]
+   },
+   {
+    "id": "150",
+    "date": "2026-12-04T21:00:00+01:00",
+    "local": "Deportivo Alavés",
+    "visitor": "RCD Espanyol",
+    "ls": 2,
+    "vs": 2,
+    "state": 7,
+    "players": [
+     {
+      "id": "2785",
+      "name": "Riedel",
+      "points": 10,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3078",
+      "name": "T. Martínez",
+      "points": 9,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2400",
+      "name": "Pere Milla",
+      "points": 9,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2520",
+      "name": "Roberto",
+      "points": 9,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3161",
+      "name": "Javi Hernández",
+      "points": 9,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2768",
+      "name": "Lucas Boyé",
+      "points": 7,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "1337",
+      "name": "Tenaglia",
+      "points": 6,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2932",
+      "name": "Ángel Pérez",
+      "points": 6,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2565",
+      "name": "A. Fortuño",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3177",
+      "name": "Vanja Drkusic",
+      "points": 6,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "988",
+      "name": "Sivera",
+      "points": 5,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3305",
+      "name": "A. Santiago",
+      "points": 4,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2474",
+      "name": "Denis Suárez",
+      "points": 3,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2552",
+      "name": "Jonny Otto",
+      "points": 3,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2569",
+      "name": "Ibañez",
+      "points": 3,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2938",
+      "name": "Koski",
+      "points": 3,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "1938",
+      "name": "Pol Lozano",
+      "points": 3,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3127",
+      "name": "Moscardo",
+      "points": 3,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2568",
+      "name": "Youssef",
+      "points": 2,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2577",
+      "name": "A. Rebbach",
+      "points": 2,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2951",
+      "name": "Sánchez Flores",
+      "points": 2,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "1950",
+      "name": "Jofre",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3294",
+      "name": "Eder Sarabia",
+      "points": 2,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "270",
+      "name": "Guevara",
+      "points": 1,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2600",
+      "name": "Mariano",
+      "points": 1,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3069",
+      "name": "Blanco",
+      "points": 1,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "1930",
+      "name": "El Hilali",
+      "points": 1,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3077",
+      "name": "Edu Expósito",
+      "points": 1,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3131",
+      "name": "Marcos",
+      "points": 1,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3169",
+      "name": "Bauza",
+      "points": 1,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2342",
+      "name": "Protesoni",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2564",
+      "name": "Aleñá",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2831",
+      "name": "Ballestero",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2885",
+      "name": "Xanet Olaiz",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2887",
+      "name": "Mañas",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3153",
+      "name": "Miguel Rodríguez",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3156",
+      "name": "Valentini",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3160",
+      "name": "A. Rodriguez",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "3257",
+      "name": "Diallo",
+      "points": 0,
+      "club": "Deportivo Alavés"
+     },
+     {
+      "id": "2316",
+      "name": "Gorosabel",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2507",
+      "name": "Dmitrovic",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2516",
+      "name": "Puado",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2930",
+      "name": "Nuñez",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3068",
+      "name": "Cabrera",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3098",
+      "name": "Q. Hartman",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3237",
+      "name": "Bryan",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "3315",
+      "name": "Makar",
+      "points": 0,
+      "club": "RCD Espanyol"
+     },
+     {
+      "id": "2623",
+      "name": "Dolan",
+      "points": -1,
+      "club": "RCD Espanyol"
+     }
+    ]
+   }
+  ]
+ },
+ "next_jornada": {
+  "week": 16,
+  "matches": [
+   {
+    "local": "Villarreal CF",
+    "visitor": "Rayo Vallecano",
+    "date": "2026-12-12T16:15:00+01:00"
+   },
+   {
+    "local": "Real Sociedad",
+    "visitor": "Getafe CF",
+    "date": "2026-12-13T18:30:00+01:00"
+   },
+   {
+    "local": "Real Madrid",
+    "visitor": "C.A. Osasuna",
+    "date": "2026-12-13T21:00:00+01:00"
+   },
+   {
+    "local": "Málaga CF",
+    "visitor": "FC Barcelona",
+    "date": "2026-12-12T18:30:00+01:00"
+   },
+   {
+    "local": "Levante UD",
+    "visitor": "Deportivo Alavés",
+    "date": "2026-12-12T14:00:00+01:00"
+   },
+   {
+    "local": "RCD Espanyol",
+    "visitor": "Celta",
+    "date": "2026-12-14T21:00:00+01:00"
+   },
+   {
+    "local": "Elche CF",
+    "visitor": "Sevilla FC",
+    "date": "2026-12-11T21:00:00+01:00"
+   },
+   {
+    "local": "RC Deportivo",
+    "visitor": "Athletic Club",
+    "date": "2026-12-13T16:15:00+01:00"
+   },
+   {
+    "local": "Real Betis",
+    "visitor": "R. Racing Club",
+    "date": "2026-12-12T21:00:00+01:00"
+   },
+   {
+    "local": "Atlético de Madrid",
+    "visitor": "Valencia CF",
+    "date": "2026-12-13T14:00:00+01:00"
+   }
+  ]
+ }
+}
