@@ -1,5 +1,15 @@
 [
  {
+  "id": "137983353",
+  "type": "venta",
+  "date": "2026-12-08T19:25:25+01:00",
+  "who": "Al-SanJuanitoFC",
+  "other": null,
+  "player": "Javi Rueda",
+  "player_id": "2714",
+  "amount": 3538931
+ },
+ {
   "id": "137858894",
   "type": "fichaje",
   "date": "2026-12-08T16:00:38+01:00",
