@@ -1,5 +1,15 @@
 [
  {
+  "id": "138375740",
+  "type": "fichaje",
+  "date": "2026-12-09T16:00:09+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Canales",
+  "player_id": "3125",
+  "amount": 15234744
+ },
+ {
   "id": "137983353",
   "type": "venta",
   "date": "2026-12-08T19:25:25+01:00",

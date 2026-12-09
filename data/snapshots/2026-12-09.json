@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "taken_at": "2026-12-09T06:20:44.431209+00:00",
+ "taken_at": "2026-12-09T20:53:06.297618+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 16,
@@ -12,7 +12,7 @@
    "manager": "Al-SanJuanitoFC",
    "points": 731,
    "week_points": 68,
-   "value": 446528650,
+   "value": 451144892,
    "position": 1,
    "prev_position": 1
   },
@@ -22,7 +22,7 @@
    "manager": "Al-Ilitihad del segu",
    "points": 644,
    "week_points": 41,
-   "value": 374475073,
+   "value": 374591533,
    "position": 2,
    "prev_position": 2
   },
@@ -32,7 +32,7 @@
    "manager": "Al-Moradí CF",
    "points": 632,
    "week_points": 47,
-   "value": 814478400,
+   "value": 836587582,
    "position": 3,
    "prev_position": 3
   },
@@ -42,7 +42,7 @@
    "manager": "Al-Malumitas FC",
    "points": 104,
    "week_points": 0,
-   "value": 178130109,
+   "value": 178680199,
    "position": 4,
    "prev_position": 4
   },
@@ -52,7 +52,7 @@
    "manager": "EnriqueVeteYa69",
    "points": 21,
    "week_points": 0,
-   "value": 139300789,
+   "value": 140022401,
    "position": 5,
    "prev_position": 5
   }
@@ -63,7 +63,7 @@
     "id": "2755",
     "name": "Ryan",
     "pos": "POR",
-    "value": 14792318,
+    "value": 14792295,
     "points": 97,
     "clause": 26647235
    },
@@ -71,7 +71,7 @@
     "id": "2604",
     "name": "Carreira",
     "pos": "DEF",
-    "value": 4212178,
+    "value": 4212174,
     "points": 44,
     "clause": 5371965
    },
@@ -79,7 +79,7 @@
     "id": "2785",
     "name": "Riedel",
     "pos": "DEF",
-    "value": 2784925,
+    "value": 2784926,
     "points": 51,
     "clause": 12866248
    },
@@ -95,15 +95,15 @@
     "id": "3184",
     "name": "H. Rincón",
     "pos": "DEF",
-    "value": 2505075,
+    "value": 2505065,
     "points": 43,
-    "clause": 2505075
+    "clause": 2505065
    },
    {
     "id": "3174",
     "name": "Mandi",
     "pos": "DEF",
-    "value": 4272596,
+    "value": 4272597,
     "points": 44,
     "clause": 4442114
    },
@@ -111,7 +111,7 @@
     "id": "2414",
     "name": "Bellerín",
     "pos": "DEF",
-    "value": 11136269,
+    "value": 11136232,
     "points": 50,
     "clause": 11561751
    },
@@ -119,7 +119,7 @@
     "id": "1930",
     "name": "El Hilali",
     "pos": "DEF",
-    "value": 33336729,
+    "value": 33336719,
     "points": 74,
     "clause": 36180862
    },
@@ -127,9 +127,9 @@
     "id": "3155",
     "name": "Grimaldo",
     "pos": "DEF",
-    "value": 113942976,
+    "value": 113942994,
     "points": 129,
-    "clause": 113942976
+    "clause": 113942994
    },
    {
     "id": "2868",
@@ -143,31 +143,31 @@
     "id": "2932",
     "name": "Ángel Pérez",
     "pos": "MED",
-    "value": 50276048,
+    "value": 50277468,
     "points": 93,
-    "clause": 50276048
+    "clause": 50277468
    },
    {
     "id": "2995",
     "name": "Mario Soriano",
     "pos": "MED",
-    "value": 45201182,
+    "value": 45201019,
     "points": 88,
-    "clause": 45201182
+    "clause": 45201019
    },
    {
     "id": "2464",
     "name": "Pepelu",
     "pos": "MED",
-    "value": 80478333,
+    "value": 80478350,
     "points": 91,
-    "clause": 80478333
+    "clause": 80478350
    },
    {
     "id": "2382",
     "name": "Isi",
     "pos": "MED",
-    "value": 5187510,
+    "value": 5187372,
     "points": 37,
     "clause": 5500000
    },
@@ -175,15 +175,15 @@
     "id": "927",
     "name": "Berenguer",
     "pos": "DEL",
-    "value": 75952358,
-    "points": 99,
-    "clause": 75952358
+    "value": 75952377,
+    "points": 111,
+    "clause": 75952377
    },
    {
     "id": "3129",
     "name": "Carlos Espí",
     "pos": "DEL",
-    "value": 4713156,
+    "value": 4713139,
     "points": 35,
     "clause": 16491296
    }
@@ -193,23 +193,23 @@
     "id": "3040",
     "name": "A. Herrero",
     "pos": "POR",
-    "value": 9851631,
+    "value": 9851626,
     "points": 57,
-    "clause": 9851631
+    "clause": 9851626
    },
    {
     "id": "2963",
     "name": "Quagliata",
     "pos": "DEF",
-    "value": 3680401,
+    "value": 3680512,
     "points": 56,
-    "clause": 3680401
+    "clause": 3680512
    },
    {
     "id": "2596",
     "name": "V. Chust",
     "pos": "DEF",
-    "value": 7357181,
+    "value": 7357167,
     "points": 59,
     "clause": 9127350
    },
@@ -217,15 +217,15 @@
     "id": "2938",
     "name": "Koski",
     "pos": "DEF",
-    "value": 35073898,
+    "value": 35073903,
     "points": 77,
-    "clause": 35073898
+    "clause": 35073903
    },
    {
     "id": "3263",
     "name": "Revivo",
     "pos": "DEF",
-    "value": 14190473,
+    "value": 14190438,
     "points": 70,
     "clause": 14247334
    },
@@ -241,7 +241,7 @@
     "id": "1337",
     "name": "Tenaglia",
     "pos": "DEF",
-    "value": 18167886,
+    "value": 18167800,
     "points": 67,
     "clause": 29318523
    },
@@ -249,17 +249,17 @@
     "id": "3099",
     "name": "Fornals",
     "pos": "MED",
-    "value": 54363758,
+    "value": 54363501,
     "points": 88,
-    "clause": 54363758
+    "clause": 54363501
    },
    {
     "id": "3100",
     "name": "Pedri",
     "pos": "MED",
-    "value": 105241441,
+    "value": 105241447,
     "points": 99,
-    "clause": 105241441
+    "clause": 105241447
    },
    {
     "id": "3036",
@@ -273,7 +273,7 @@
     "id": "3108",
     "name": "Aubameyang",
     "pos": "DEL",
-    "value": 77397152,
+    "value": 77395456,
     "points": 86,
     "clause": 126250095
    },
@@ -281,15 +281,15 @@
     "id": "3262",
     "name": "Félix Correia",
     "pos": "DEL",
-    "value": 22866787,
+    "value": 22866792,
     "points": 84,
-    "clause": 22866787
+    "clause": 22866792
    },
    {
     "id": "2962",
     "name": "Luismi Cruz",
     "pos": "DEL",
-    "value": 7352195,
+    "value": 7352188,
     "points": 64,
     "clause": 13329565
    },
@@ -312,14 +312,6 @@
   ],
   "37006883": [
    {
-    "id": "988",
-    "name": "Sivera",
-    "pos": "POR",
-    "value": 24015717,
-    "points": 106,
-    "clause": 47037289
-   },
-   {
     "id": "204",
     "name": "Aitor Fdez",
     "pos": "POR",
@@ -328,28 +320,12 @@
     "clause": 1000000
    },
    {
-    "id": "2530",
-    "name": "Huijsen",
-    "pos": "DEF",
-    "value": 71882472,
-    "points": 92,
-    "clause": 71882472
-   },
-   {
-    "id": "2525",
-    "name": "Salinas",
-    "pos": "DEF",
-    "value": 726446,
-    "points": 25,
-    "clause": 1000000
-   },
-   {
-    "id": "3068",
-    "name": "Cabrera",
-    "pos": "DEF",
-    "value": 28866922,
-    "points": 72,
-    "clause": 28866922
+    "id": "988",
+    "name": "Sivera",
+    "pos": "POR",
+    "value": 24015670,
+    "points": 106,
+    "clause": 47037289
    },
    {
     "id": "3026",
@@ -360,68 +336,100 @@
     "clause": 2477947
    },
    {
+    "id": "2525",
+    "name": "Salinas",
+    "pos": "DEF",
+    "value": 726446,
+    "points": 25,
+    "clause": 1000000
+   },
+   {
+    "id": "2530",
+    "name": "Huijsen",
+    "pos": "DEF",
+    "value": 71882154,
+    "points": 92,
+    "clause": 71882154
+   },
+   {
+    "id": "3068",
+    "name": "Cabrera",
+    "pos": "DEF",
+    "value": 28866927,
+    "points": 72,
+    "clause": 28866927
+   },
+   {
     "id": "3082",
     "name": "Lejeune",
     "pos": "DEF",
-    "value": 17439272,
-    "points": 58,
-    "clause": 17439272
-   },
-   {
-    "id": "3101",
-    "name": "Bellingham",
-    "pos": "MED",
-    "value": 163053119,
-    "points": 141,
-    "clause": 163053119
+    "value": 17439184,
+    "points": 54,
+    "clause": 17439184
    },
    {
     "id": "2556",
     "name": "Buchanan",
     "pos": "MED",
-    "value": 10528667,
+    "value": 10528551,
     "points": 51,
-    "clause": 10528667
+    "clause": 10528551
+   },
+   {
+    "id": "3125",
+    "name": "Canales",
+    "pos": "MED",
+    "value": 15234644,
+    "points": 67,
+    "clause": 15234744
+   },
+   {
+    "id": "3101",
+    "name": "Bellingham",
+    "pos": "MED",
+    "value": 163053145,
+    "points": 141,
+    "clause": 163053145
    },
    {
     "id": "1674",
     "name": "Arda Güler",
     "pos": "MED",
-    "value": 157262079,
+    "value": 157262103,
     "points": 166,
-    "clause": 157262079
+    "clause": 157262103
    },
    {
     "id": "652",
     "name": "Rubén García",
     "pos": "MED",
-    "value": 21771215,
+    "value": 21771218,
     "points": 76,
-    "clause": 21771215
+    "clause": 21771218
    },
    {
     "id": "3152",
     "name": "Y. Zabiri",
     "pos": "DEL",
-    "value": 91374944,
+    "value": 91374957,
     "points": 107,
-    "clause": 91374944
+    "clause": 91374957
    },
    {
     "id": "2520",
     "name": "Roberto",
     "pos": "DEL",
-    "value": 50729375,
+    "value": 50729385,
     "points": 85,
-    "clause": 50729375
+    "clause": 50729385
    },
    {
     "id": "2522",
     "name": "Raphinha",
     "pos": "DEL",
-    "value": 180339488,
+    "value": 180338677,
     "points": 200,
-    "clause": 180339488
+    "clause": 180338677
    }
   ],
   "37024497": [
@@ -453,9 +461,9 @@
     "id": "2479",
     "name": "Kike Salas",
     "pos": "DEF",
-    "value": 53072306,
+    "value": 53072317,
     "points": 82,
-    "clause": 53072306
+    "clause": 53072317
    },
    {
     "id": "2936",
@@ -469,15 +477,15 @@
     "id": "1029",
     "name": "Álvaro García",
     "pos": "MED",
-    "value": 7286066,
-    "points": 56,
+    "value": 7285987,
+    "points": 53,
     "clause": 23204656
    },
    {
     "id": "2338",
     "name": "Aimar",
     "pos": "MED",
-    "value": 2984514,
+    "value": 2984515,
     "points": 36,
     "clause": 29398281
    },
@@ -501,9 +509,9 @@
     "id": "3083",
     "name": "Nico Williams",
     "pos": "DEL",
-    "value": 98578551,
-    "points": 89,
-    "clause": 98578551
+    "value": 98578562,
+    "points": 91,
+    "clause": 98578562
    }
   ],
   "39060670": [
@@ -519,7 +527,7 @@
     "id": "2429",
     "name": "Fran García",
     "pos": "DEF",
-    "value": 17098563,
+    "value": 17098565,
     "points": 44,
     "clause": 17378125
    },
@@ -527,7 +535,7 @@
     "id": "2533",
     "name": "Á. Carreras",
     "pos": "DEF",
-    "value": 2622581,
+    "value": 2622579,
     "points": 32,
     "clause": 18117700
    },
@@ -535,7 +543,7 @@
     "id": "3107",
     "name": "Konaté",
     "pos": "DEF",
-    "value": 42300278,
+    "value": 42300282,
     "points": 56,
     "clause": 48629681
    },
@@ -551,7 +559,7 @@
     "id": "3133",
     "name": "Mangala",
     "pos": "MED",
-    "value": 3288210,
+    "value": 3288211,
     "points": 42,
     "clause": 17601283
    },
@@ -583,7 +591,7 @@
     "id": "3210",
     "name": "Gordon",
     "pos": "DEL",
-    "value": 65536807,
+    "value": 65536022,
     "points": 90,
     "clause": 69398702
    }
