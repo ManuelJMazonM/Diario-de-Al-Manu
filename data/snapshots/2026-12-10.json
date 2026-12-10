@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "taken_at": "2026-12-10T00:22:52.381814+00:00",
+ "taken_at": "2026-12-10T06:20:43.534577+00:00",
  "league_id": "017729275",
  "league_name": "SUPER LIGA RIVES 26-27",
  "week": 16,
@@ -12,7 +12,7 @@
    "manager": "Al-SanJuanitoFC",
    "points": 731,
    "week_points": 68,
-   "value": 451145966,
+   "value": 454678717,
    "position": 1,
    "prev_position": 1
   },
@@ -22,7 +22,7 @@
    "manager": "Al-Ilitihad del segu",
    "points": 644,
    "week_points": 41,
-   "value": 374591533,
+   "value": 374240325,
    "position": 2,
    "prev_position": 2
   },
@@ -32,7 +32,7 @@
    "manager": "Al-Moradí CF",
    "points": 632,
    "week_points": 47,
-   "value": 836587582,
+   "value": 842045426,
    "position": 3,
    "prev_position": 3
   },
@@ -42,7 +42,7 @@
    "manager": "Al-Malumitas FC",
    "points": 104,
    "week_points": 0,
-   "value": 178680143,
+   "value": 179074879,
    "position": 4,
    "prev_position": 4
   },
@@ -52,7 +52,7 @@
    "manager": "EnriqueVeteYa69",
    "points": 21,
    "week_points": 0,
-   "value": 140021621,
+   "value": 140591177,
    "position": 5,
    "prev_position": 5
   }
