@@ -1,5 +1,15 @@
 [
  {
+  "id": "139044851",
+  "type": "venta",
+  "date": "2026-12-10T17:24:20+01:00",
+  "who": "Al-Moradí CF",
+  "other": null,
+  "player": "Buchanan",
+  "player_id": "2556",
+  "amount": 11243802
+ },
+ {
   "id": "138375740",
   "type": "fichaje",
   "date": "2026-12-09T16:00:09+01:00",
